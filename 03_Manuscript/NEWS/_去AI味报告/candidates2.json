@@ -1,0 +1,256 @@
+{
+ "meta": {
+  "n_candidates": 35,
+  "n_rename": 14,
+  "n_cohesion": 13,
+  "n_colon": 8,
+  "n_iso3": 0,
+  "truncated": false
+ },
+ "rename": [
+  {
+   "type": "rename",
+   "file": "draft-v4-humanizer2.md",
+   "line": 8,
+   "para": "一张 herb-compound-target 表，一张疾病靶点表，取个交集，画个 Venn，然后挑几个基因开始写故事。中药网络药理学的流程，多半停在这一步。"
+  },
+  {
+   "type": "rename",
+   "file": "draft-v4-humanizer2.md",
+   "line": 10,
+   "para": "交集里躺着几十上百个靶点，凭什么说哪几个重要？靠感觉，或者靠谁的名字顺眼。"
+  },
+  {
+   "type": "rename",
+   "file": "draft-v4-humanizer2.md",
+   "line": 12,
+   "para": "TCMDATA 补的是靶点排序这一步。它把散在各处的活收进一个 R 包，从数据整理一路排到候选靶点，顺带让 AI 帮忙读结果。"
+  },
+  {
+   "type": "rename",
+   "file": "draft-v4-humanizer2.md",
+   "line": 14,
+   "para": "我把摘要和文档站对着看了一遍。数据这层先做了一件不太起眼的事：把多个公开来源的 herb-compound-target 关联合到一起，清洗完再统一 gene symbol，剩下 1,808 味药材、2,068 个有靶点关联的化合物、15,889 个人类蛋白靶点。"
+  },
+  {
+   "type": "rename",
+   "file": "draft-v4-humanizer2.md",
+   "line": 16,
+   "para": "讲真，这一步最费时间，也最没人写进亮点里。换个来源基因名对不上，后面全白搭。"
+  },
+  {
+   "type": "rename",
+   "file": "draft-v4-humanizer2.md",
+   "line": 22,
+   "para": "从 BATMAN 2.0、TCMIO、NPASS 这些资源进，走 PubMed 预处理和 PubChem 注释，接组学输入、网络构建、富集，再到 PPI、机器学习，最后一格留给 AI。富集那格挂的是 clusterProfiler，自己写的包被摆进流程里，我就不多说了。"
+  },
+  {
+   "type": "rename",
+   "file": "draft-v4-humanizer2.md",
+   "line": 24,
+   "para": "我数了一下，靶点优先级这块给了 19 种 PPI 中心性指标，社区发现算法收了 4 种（Louvain、MCODE、MCL、fast greedy），外加一个可配的网络扰动框架。文档里举的例子是 knockout 掉 IL6，看网络前后怎么变。再往上，机器学习那层把 LASSO、Random Forest 配 Boruta、SVM-RFE 和 XGBoost 一起跑，最后取 consensus。"
+  },
+  {
+   "type": "rename",
+   "file": "draft-v4-humanizer2.md",
+   "line": 26,
+   "para": "取 consensus 这件事我比较在意。四个模型各挑各的，挑到哪个算哪个，是我最不信的那种做法。"
+  },
+  {
+   "type": "rename",
+   "file": "draft-v4-humanizer2.md",
+   "line": 28,
+   "para": "第 9 章是 AI 模块，分了解读层、agent 层和 skill 层。tcmagent() 跑一次性任务，tcmchat() 开会话，createtcmtaskagent() 可以自己拼 agent，skills 还能自定义。我特意翻了配置那节，官方 OpenAI、Anthropic、DeepSeek 和中转端点都列了，能解读富集对象、PPI 对象，也能起草结果段落。"
+  },
+  {
+   "type": "rename",
+   "file": "draft-v4-humanizer2.md",
+   "line": 30,
+   "para": "AI 把结果写成一段流畅的话，跟这段结论站得住，是两码事。文章自己在结论里也写了边界：解读要看公共数据库的覆盖度，筛出来的靶点还得靠实验验证。富集分析里的坑我以前写过，换个更会写故事的模型，坑不会自己消失。"
+  },
+  {
+   "type": "rename",
+   "file": "draft-v4-humanizer2.md",
+   "line": 32,
+   "para": "案例用的是灵芝（Ganoderma lucidum）对脓毒症（sepsis）。TCMDATA 排出 4 个候选靶点，MAPK14、CASP1、ARG1、PPARG，外部疾病数据库、文献证据和分子 docking 都对得上。"
+  },
+  {
+   "type": "rename",
+   "file": "draft-v4-humanizer2.md",
+   "line": 36,
+   "para": "我见过太多文章，走到这一步就把「提示」写成「驱动」，把相关性写成机制。这话得说在前面，免得有人拿着图就去写「灵芝通过某通路治疗脓毒症」。"
+  },
+  {
+   "type": "rename",
+   "file": "draft-v4-humanizer2.md",
+   "line": 38,
+   "para": "做工具我向来不信一键出结论，更在意数据从哪来、每一步能不能重跑、别人接手能不能改。TCMDATA 把清洗、标准化、网络分析、可视化和 AI 解读都收进一个 R 包，文档写到十章，我觉得这件事比那 4 个靶点更值得记一笔。"
+  },
+  {
+   "type": "rename",
+   "file": "draft-v4-humanizer2.md",
+   "line": 40,
+   "para": "当然包也有代价。外部数据库一更新，结果就可能跟着变，公共数据的老问题，谁也躲不掉。人生苦短，先把能复现的部分做扎实。"
+  }
+ ],
+ "cohesion": [
+  {
+   "type": "cohesion",
+   "file": "draft-v4-humanizer2.md",
+   "line": 10,
+   "prev_tail": "中药网络药理学的流程，多半停在这一步",
+   "next_head": "交集里躺着几十上百个靶点，凭什么说哪几个重要"
+  },
+  {
+   "type": "cohesion",
+   "file": "draft-v4-humanizer2.md",
+   "line": 12,
+   "prev_tail": "靠感觉，或者靠谁的名字顺眼",
+   "next_head": "TCMDATA 补的是靶点排序这一步"
+  },
+  {
+   "type": "cohesion",
+   "file": "draft-v4-humanizer2.md",
+   "line": 14,
+   "prev_tail": "它把散在各处的活收进一个 R 包，从数据整理一路排到候选靶点，顺带让 AI 帮忙读结果",
+   "next_head": "我把摘要和文档站对着看了一遍"
+  },
+  {
+   "type": "cohesion",
+   "file": "draft-v4-humanizer2.md",
+   "line": 16,
+   "prev_tail": "数据这层先做了一件不太起眼的事：把多个公开来源的 herb-compound-target 关联合到一起，清洗完再统一 gene symbol，剩下 1,808 味药材、2,068 个有靶点关联的化合物、15,889 个人类蛋白靶点",
+   "next_head": "讲真，这一步最费时间，也最没人写进亮点里"
+  },
+  {
+   "type": "cohesion",
+   "file": "draft-v4-humanizer2.md",
+   "line": 22,
+   "prev_tail": "换个来源基因名对不上，后面全白搭",
+   "next_head": "从 BATMAN 2.0、TCMIO、NPASS 这些资源进，走 PubMed 预处理和 PubChem 注释，接组学输入、网络构建、富集，再到 PPI、机器学习，最后一格留给 AI"
+  },
+  {
+   "type": "cohesion",
+   "file": "draft-v4-humanizer2.md",
+   "line": 24,
+   "prev_tail": "富集那格挂的是 clusterProfiler，自己写的包被摆进流程里，我就不多说了",
+   "next_head": "我数了一下，靶点优先级这块给了 19 种 PPI 中心性指标，社区发现算法收了 4 种（Louvain、MCODE、MCL、fast greedy），外加一个可配的网络扰动框架"
+  },
+  {
+   "type": "cohesion",
+   "file": "draft-v4-humanizer2.md",
+   "line": 26,
+   "prev_tail": "再往上，机器学习那层把 LASSO、Random Forest 配 Boruta、SVM-RFE 和 XGBoost 一起跑，最后取 consensus",
+   "next_head": "取 consensus 这件事我比较在意"
+  },
+  {
+   "type": "cohesion",
+   "file": "draft-v4-humanizer2.md",
+   "line": 28,
+   "prev_tail": "四个模型各挑各的，挑到哪个算哪个，是我最不信的那种做法",
+   "next_head": "第 9 章是 AI 模块，分了解读层、agent 层和 skill 层"
+  },
+  {
+   "type": "cohesion",
+   "file": "draft-v4-humanizer2.md",
+   "line": 30,
+   "prev_tail": "我特意翻了配置那节，官方 OpenAI、Anthropic、DeepSeek 和中转端点都列了，能解读富集对象、PPI 对象，也能起草结果段落",
+   "next_head": "AI 把结果写成一段流畅的话，跟这段结论站得住，是两码事"
+  },
+  {
+   "type": "cohesion",
+   "file": "draft-v4-humanizer2.md",
+   "line": 32,
+   "prev_tail": "富集分析里的坑我以前写过，换个更会写故事的模型，坑不会自己消失",
+   "next_head": "案例用的是灵芝（Ganoderma lucidum）对脓毒症（sepsis）"
+  },
+  {
+   "type": "cohesion",
+   "file": "draft-v4-humanizer2.md",
+   "line": 36,
+   "prev_tail": "TCMDATA 排出 4 个候选靶点，MAPK14、CASP1、ARG1、PPARG，外部疾病数据库、文献证据和分子 docking 都对得上",
+   "next_head": "我见过太多文章，走到这一步就把「提示」写成「驱动」，把相关性写成机制"
+  },
+  {
+   "type": "cohesion",
+   "file": "draft-v4-humanizer2.md",
+   "line": 38,
+   "prev_tail": "这话得说在前面，免得有人拿着图就去写「灵芝通过某通路治疗脓毒症」",
+   "next_head": "做工具我向来不信一键出结论，更在意数据从哪来、每一步能不能重跑、别人接手能不能改"
+  },
+  {
+   "type": "cohesion",
+   "file": "draft-v4-humanizer2.md",
+   "line": 40,
+   "prev_tail": "TCMDATA 把清洗、标准化、网络分析、可视化和 AI 解读都收进一个 R 包，文档写到十章，我觉得这件事比那 4 个靶点更值得记一笔",
+   "next_head": "当然包也有代价"
+  }
+ ],
+ "colon": [
+  {
+   "type": "colon",
+   "file": "draft-v4-humanizer2.md",
+   "line": 2,
+   "colon_before": "title",
+   "colon_after": " TCMDATA：中药网络药理学那点事",
+   "sentence": "title: TCMDATA：中药网络药理学那点事"
+  },
+  {
+   "type": "colon",
+   "file": "draft-v4-humanizer2.md",
+   "line": 3,
+   "colon_before": "date",
+   "colon_after": " 2026-12-01",
+   "sentence": "date: 2026-12-01"
+  },
+  {
+   "type": "colon",
+   "file": "draft-v4-humanizer2.md",
+   "line": 4,
+   "colon_before": "author",
+   "colon_after": " YGC",
+   "sentence": "author: YGC"
+  },
+  {
+   "type": "colon",
+   "file": "draft-v4-humanizer2.md",
+   "line": 5,
+   "colon_before": "publish",
+   "colon_after": " true",
+   "sentence": "publish: true"
+  },
+  {
+   "type": "colon",
+   "file": "draft-v4-humanizer2.md",
+   "line": 14,
+   "colon_before": "数据这层先做了一件不太起眼的事",
+   "colon_after": "把多个公开来源的 herb-compound-target 关联合到一起，清洗完再统一 gene symbol，剩下 1",
+   "sentence": "我把摘要和文档站对着看了一遍。数据这层先做了一件不太起眼的事：把多个公开来源的 herb-compound-target 关联合到一起，清洗完再统一 gene symbol，剩下 1,808 味药材、2,068 个有靶点关联的化合物、15,"
+  },
+  {
+   "type": "colon",
+   "file": "draft-v4-humanizer2.md",
+   "line": 30,
+   "colon_before": "文章自己在结论里也写了边界",
+   "colon_after": "解读要看公共数据库的覆盖度，筛出来的靶点还得靠实验验证。富集分析里的坑我以前写过，换个更会写故事的模型，坑不会自己消失。",
+   "sentence": "AI 把结果写成一段流畅的话，跟这段结论站得住，是两码事。文章自己在结论里也写了边界：解读要看公共数据库的覆盖度，筛出来的靶点还得靠实验验证。富集分析里的坑我以前写过，换个更会写故事的模型，坑不会自己消失。"
+  },
+  {
+   "type": "colon",
+   "file": "draft-v4-humanizer2.md",
+   "line": 55,
+   "colon_before": "> **Citation",
+   "colon_after": "** He N, Xu S, Mo K, et al. TCMDATA: An integrated R package",
+   "sentence": "> **Citation:** He N, Xu S, Mo K, et al. TCMDATA: An integrated R package for target-oriented network pharmacology analy"
+  },
+  {
+   "type": "colon",
+   "file": "draft-v4-humanizer2.md",
+   "line": 55,
+   "colon_before": "r Pharmacology***. 2026, 19(1)",
+   "colon_after": "372-388.",
+   "sentence": "> **Citation:** He N, Xu S, Mo K, et al. TCMDATA: An integrated R package for target-oriented network pharmacology analy"
+  }
+ ],
+ "iso3": []
+}
