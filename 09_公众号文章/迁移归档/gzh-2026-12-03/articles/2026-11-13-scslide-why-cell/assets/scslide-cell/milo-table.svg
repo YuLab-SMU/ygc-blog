@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="940" viewBox="0 0 1600 940">
+<rect width="1600" height="940" fill="#F7F4EE"/>
+<text x="80" y="96" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="40" fill="#1F2A33" font-weight="bold" text-anchor="start">同一张矩阵，两种用法</text>
+<text x="80" y="142" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#6B7A85" font-weight="normal" text-anchor="start">Milo 把样本 × 邻域的表拿去做检验，scSLIDE 拿它去排样本。</text>
+<rect x="80" y="190" width="340" height="64" fill="#2B6777"/>
+<rect x="420" y="190" width="590" height="64" fill="#2B6777"/>
+<rect x="1010" y="190" width="510" height="64" fill="#E07B39"/>
+<text x="106" y="232" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#FFFFFF" font-weight="bold" text-anchor="start">维度</text>
+<text x="446" y="232" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#FFFFFF" font-weight="bold" text-anchor="start">Milo（2022）</text>
+<text x="1036" y="232" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#FFFFFF" font-weight="bold" text-anchor="start">scSLIDE（2027）</text>
+<rect x="80" y="254" width="340" height="84" fill="#FFFFFF"/>
+<rect x="420" y="254" width="590" height="84" fill="#FFFFFF"/>
+<rect x="1010" y="254" width="510" height="84" fill="#FFFFFF"/>
+<text x="106" y="306" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#6B7A85" font-weight="bold" text-anchor="start">参考点</text>
+<text x="446" y="306" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#1F2A33" font-weight="normal" text-anchor="start">随机抽索引细胞</text>
+<text x="1036" y="306" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#1F2A33" font-weight="normal" text-anchor="start">leverage score 挑 5,000 个</text>
+<rect x="80" y="338" width="340" height="84" fill="#F2EEE5"/>
+<rect x="420" y="338" width="590" height="84" fill="#F2EEE5"/>
+<rect x="1010" y="338" width="510" height="84" fill="#F2EEE5"/>
+<text x="106" y="390" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#6B7A85" font-weight="bold" text-anchor="start">邻域</text>
+<text x="446" y="390" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#1F2A33" font-weight="normal" text-anchor="start">重叠 kNN（k = 10，50 PC）</text>
+<text x="1036" y="390" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#1F2A33" font-weight="normal" text-anchor="start">每个细胞连最近的 5 个 landmark</text>
+<rect x="80" y="422" width="340" height="84" fill="#FFFFFF"/>
+<rect x="420" y="422" width="590" height="84" fill="#FFFFFF"/>
+<rect x="1010" y="422" width="510" height="84" fill="#FFFFFF"/>
+<text x="106" y="474" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#6B7A85" font-weight="bold" text-anchor="start">矩阵</text>
+<text x="446" y="474" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#1F2A33" font-weight="normal" text-anchor="start">样本 × 邻域，细胞计数</text>
+<text x="1036" y="474" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#1F2A33" font-weight="normal" text-anchor="start">样本 × landmark，细胞密度</text>
+<rect x="80" y="506" width="340" height="84" fill="#F2EEE5"/>
+<rect x="420" y="506" width="590" height="84" fill="#F2EEE5"/>
+<rect x="1010" y="506" width="510" height="84" fill="#F2EEE5"/>
+<text x="106" y="558" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#6B7A85" font-weight="bold" text-anchor="start">归一化</text>
+<text x="446" y="558" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#1F2A33" font-weight="normal" text-anchor="start">负二项 GLM + 测序深度 offset</text>
+<text x="1036" y="558" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#1F2A33" font-weight="normal" text-anchor="start">卡方残差，只做归一化</text>
+<rect x="80" y="590" width="340" height="84" fill="#FFFFFF"/>
+<rect x="420" y="590" width="590" height="84" fill="#FFFFFF"/>
+<rect x="1010" y="590" width="510" height="84" fill="#FFFFFF"/>
+<text x="106" y="642" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#6B7A85" font-weight="bold" text-anchor="start">表征空间</text>
+<text x="446" y="642" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#1F2A33" font-weight="normal" text-anchor="start">无监督的 PC 或整合结果</text>
+<text x="1036" y="642" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#1F2A33" font-weight="normal" text-anchor="start">类型轴 + 监督 PLS 轴，各占一半</text>
+<rect x="80" y="674" width="340" height="84" fill="#F2EEE5"/>
+<rect x="420" y="674" width="590" height="84" fill="#F2EEE5"/>
+<rect x="1010" y="674" width="510" height="84" fill="#F2EEE5"/>
+<text x="106" y="726" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#6B7A85" font-weight="bold" text-anchor="start">主要输出</text>
+<text x="446" y="726" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#1F2A33" font-weight="normal" text-anchor="start">逐邻域的 DA：p 值、logFC</text>
+<text x="1036" y="726" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#1F2A33" font-weight="normal" text-anchor="start">样本嵌入、轨迹、沿轨迹的差异表达</text>
+<rect x="80" y="758" width="340" height="84" fill="#FFFFFF"/>
+<rect x="420" y="758" width="590" height="84" fill="#FFFFFF"/>
+<rect x="1010" y="758" width="510" height="84" fill="#FFFFFF"/>
+<text x="106" y="810" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#6B7A85" font-weight="bold" text-anchor="start">零假设</text>
+<text x="446" y="810" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#1F2A33" font-weight="normal" text-anchor="start">有，能带协变量、做多重校正</text>
+<text x="1036" y="810" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="23" fill="#E07B39" font-weight="bold" text-anchor="start">没有</text>
+<line x1="80" y1="842" x2="1520" y2="842" stroke="#D8D2C6" stroke-width="2"/>
+<text x="80" y="898" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="22" fill="#1F2A33" font-weight="normal" text-anchor="start">最后一行是分水岭：Milo 给的是带零假设的检验，scSLIDE 给的是坐标。</text>
+<text x="80" y="934" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#6B7A85" font-weight="normal" text-anchor="start">来源：Dann et al., Nat Biotechnol 2022；Jiang et al., Cell 2027 及其 STAR Methods。</text>
+</svg>

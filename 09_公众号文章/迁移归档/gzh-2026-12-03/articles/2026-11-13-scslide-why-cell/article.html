@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>scSLIDE 凭什么发 Cell</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted Grotesk:wght@400;700&amp;family=Source Sans Pro:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="YGC"/><meta property="og:title" content="scSLIDE 凭什么发 Cell"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="scSLIDE 凭什么发 Cell"/><meta name="twitter:description" content="[!一句话版本：零件我一件件查过，六个全是现成的；连“样本 × 邻域”这张矩阵，Milo 2022 年就做过了。它上 Cell 靠两样：一个用标签监督出来的样本坐标，和两个 AD 队列的复现率从 17.8% 拉到 79.1%。软肋也有，最实在的那条藏在补充材料里。] 有人问我，Seurat 6.0 里那个 scSLIDE，不就是数了数细胞，凭什么发 Cell。 我第一反应是同意。 一个方法，中间没有新统计量，没有新模型，就是把单细胞的数据变成一张样本级的表，凭什么。 然后我把 61 页的 PDF 读完了，从投稿到接收十个月。读完，这个“凭什么”我还是想问，只是问的东西换了。 我对“新方法”这..."/><meta property="og:description" content="[!一句话版本：零件我一件件查过，六个全是现成的；连“样本 × 邻域”这张矩阵，Milo 2022 年就做过了。它上 Cell 靠两样：一个用标签监督出来的样本坐标，和两个 AD 队列的复现率从 17.8% 拉到 79.1%。软肋也有，最实在的那条藏在补充材料里。] 有人问我，Seurat 6.0 里那个 scSLIDE，不就是数了数细胞，凭什么发 Cell。 我第一反应是同意。 一个方法，中间没有新统计量，没有新模型，就是把单细胞的数据变成一张样本级的表，凭什么。 然后我把 61 页的 PDF 读完了，从投稿到接收十个月。读完，这个“凭什么”我还是想问，只是问的东西换了。 我对“新方法”这..."/><meta property="og:image:alt" content="[!一句话版本：零件我一件件查过，六个全是现成的；连“样本 × 邻域”这张矩阵，Milo 2022 年就做过了。它上 Cell 靠两样：一个用标签监督出来的样本坐标，和两个 AD 队列的复现率从 17.8% 拉到 79.1%。软肋也有，最实在的那条藏在补充材料里。] 有人问我，Seurat 6.0 里那个 scSLIDE，不就是数了数细胞，凭什么发 Cell。 我第一反应是同意。 一个方法，中间没有新统计量，没有新模型，就是把单细胞的数据变成一张样本级的表，凭什么。 然后我把 61 页的 PDF 读完了，从投稿到接收十个月。读完，这个“凭什么”我还是想问，只是问的东西换了。 我对“新方法”这..."/><meta property="twitter:domain" content="quartz.jzhao.xyz"/><meta property="og:url" content="https://quartz.jzhao.xyz/09_公众号文章/迁移归档/gzh-2026-12-03/articles/2026-11-13-scslide-why-cell/article"/><meta property="twitter:url" content="https://quartz.jzhao.xyz/09_公众号文章/迁移归档/gzh-2026-12-03/articles/2026-11-13-scslide-why-cell/article"/><link rel="icon" href="../../../../../static/icon.png"/><meta name="description" content="[!一句话版本：零件我一件件查过，六个全是现成的；连“样本 × 邻域”这张矩阵，Milo 2022 年就做过了。它上 Cell 靠两样：一个用标签监督出来的样本坐标，和两个 AD 队列的复现率从 17.8% 拉到 79.1%。软肋也有，最实在的那条藏在补充材料里。] 有人问我，Seurat 6.0 里那个 scSLIDE，不就是数了数细胞，凭什么发 Cell。 我第一反应是同意。 一个方法，中间没有新统计量，没有新模型，就是把单细胞的数据变成一张样本级的表，凭什么。 然后我把 61 页的 PDF 读完了，从投稿到接收十个月。读完，这个“凭什么”我还是想问，只是问的东西换了。 我对“新方法”这..."/><meta name="generator" content="Quartz"/><link href="../../../../../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIm1lcm1haWQuaW5saW5lLnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUdGO0VBQ0U7OztBQUtGO0VBQ0U7RUFDQTs7O0FBSUo7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7O0FBR0Y7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTs7QUFHRjtFQUNFOztBQUlGO0VBQ0U7RUFDQTtFQUNBIiwic291cmNlc0NvbnRlbnQiOlsiLmV4cGFuZC1idXR0b24ge1xuICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gIGRpc3BsYXk6IGZsZXg7XG4gIGZsb2F0OiByaWdodDtcbiAgcGFkZGluZzogMC40cmVtO1xuICBtYXJnaW46IDAuM3JlbTtcbiAgcmlnaHQ6IDA7IC8vIE5PVEU6IHJpZ2h0IHdpbGwgYmUgc2V0IGluIG1lcm1haWQuaW5saW5lLnRzXG4gIGNvbG9yOiB2YXIoLS1ncmF5KTtcbiAgYm9yZGVyLWNvbG9yOiB2YXIoLS1kYXJrKTtcbiAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICBib3JkZXI6IDFweCBzb2xpZDtcbiAgYm9yZGVyLXJhZGl1czogNXB4O1xuICBvcGFjaXR5OiAwO1xuICB0cmFuc2l0aW9uOiAwLjJzO1xuXG4gICYgPiBzdmcge1xuICAgIGZpbGw6IHZhcigtLWxpZ2h0KTtcbiAgICBmaWx0ZXI6IGNvbnRyYXN0KDAuMyk7XG4gIH1cblxuICAmOmhvdmVyIHtcbiAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgYm9yZGVyLWNvbG9yOiB2YXIoLS1zZWNvbmRhcnkpO1xuICB9XG5cbiAgJjpmb2N1cyB7XG4gICAgb3V0bGluZTogMDtcbiAgfVxufVxuXG5wcmUge1xuICAmOmhvdmVyID4gLmV4cGFuZC1idXR0b24ge1xuICAgIG9wYWNpdHk6IDE7XG4gICAgdHJhbnNpdGlvbjogMC4ycztcbiAgfVxufVxuXG4jbWVybWFpZC1jb250YWluZXIge1xuICBwb3NpdGlvbjogZml4ZWQ7XG4gIGNvbnRhaW46IGxheW91dDtcbiAgei1pbmRleDogOTk5O1xuICBsZWZ0OiAwO1xuICB0b3A6IDA7XG4gIHdpZHRoOiAxMDB2dztcbiAgaGVpZ2h0OiAxMDB2aDtcbiAgb3ZlcmZsb3c6IGhpZGRlbjtcbiAgZGlzcGxheTogbm9uZTtcbiAgYmFja2Ryb3AtZmlsdGVyOiBibHVyKDRweCk7XG4gIGJhY2tncm91bmQ6IHJnYmEoMCwgMCwgMCwgMC41KTtcblxuICAmLmFjdGl2ZSB7XG4gICAgZGlzcGxheTogaW5saW5lLWJsb2NrO1xuICB9XG5cbiAgJiA+ICNtZXJtYWlkLXNwYWNlIHtcbiAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWxpZ2h0KTtcbiAgICBib3JkZXItcmFkaXVzOiA1cHg7XG4gICAgcG9zaXRpb246IGZpeGVkO1xuICAgIHRvcDogNTAlO1xuICAgIGxlZnQ6IDUwJTtcbiAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZSgtNTAlLCAtNTAlKTtcbiAgICBoZWlnaHQ6IDgwdmg7XG4gICAgd2lkdGg6IDgwdnc7XG4gICAgb3ZlcmZsb3c6IGhpZGRlbjtcblxuICAgICYgPiAubWVybWFpZC1jb250ZW50IHtcbiAgICAgIHBvc2l0aW9uOiByZWxhdGl2ZTtcbiAgICAgIHRyYW5zZm9ybS1vcmlnaW46IDAgMDtcbiAgICAgIHRyYW5zaXRpb246IHRyYW5zZm9ybSAwLjFzIGVhc2U7XG4gICAgICBvdmVyZmxvdzogdmlzaWJsZTtcbiAgICAgIG1pbi1oZWlnaHQ6IDIwMHB4O1xuICAgICAgbWluLXdpZHRoOiAyMDBweDtcblxuICAgICAgcHJlIHtcbiAgICAgICAgbWFyZ2luOiAwO1xuICAgICAgICBib3JkZXI6IG5vbmU7XG4gICAgICB9XG5cbiAgICAgIHN2ZyB7XG4gICAgICAgIG1heC13aWR0aDogbm9uZTtcbiAgICAgICAgaGVpZ2h0OiBhdXRvO1xuICAgICAgfVxuICAgIH1cblxuICAgICYgPiAubWVybWFpZC1jb250cm9scyB7XG4gICAgICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gICAgICBib3R0b206IDIwcHg7XG4gICAgICByaWdodDogMjBweDtcbiAgICAgIGRpc3BsYXk6IGZsZXg7XG4gICAgICBnYXA6IDhweDtcbiAgICAgIHBhZGRpbmc6IDhweDtcbiAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0KTtcbiAgICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICBib3JkZXItcmFkaXVzOiA2cHg7XG4gICAgICBib3gtc2hhZG93OiAwIDJweCA0cHggcmdiYSgwLCAwLCAwLCAwLjEpO1xuICAgICAgei1pbmRleDogMjtcblxuICAgICAgLm1lcm1haWQtY29udHJvbC1idXR0b24ge1xuICAgICAgICBkaXNwbGF5OiBmbGV4O1xuICAgICAgICBhbGlnbi1pdGVtczogY2VudGVyO1xuICAgICAgICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjtcbiAgICAgICAgd2lkdGg6IDMycHg7XG4gICAgICAgIGhlaWdodDogMzJweDtcbiAgICAgICAgcGFkZGluZzogMDtcbiAgICAgICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHQpO1xuICAgICAgICBjb2xvcjogdmFyKC0tZGFyayk7XG4gICAgICAgIGJvcmRlci1yYWRpdXM6IDRweDtcbiAgICAgICAgY3Vyc29yOiBwb2ludGVyO1xuICAgICAgICBmb250LXNpemU6IDE2cHg7XG4gICAgICAgIGZvbnQtZmFtaWx5OiB2YXIoLS1ib2R5Rm9udCk7XG4gICAgICAgIHRyYW5zaXRpb246IGFsbCAwLjJzIGVhc2U7XG5cbiAgICAgICAgJjpob3ZlciB7XG4gICAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgfVxuXG4gICAgICAgICY6YWN0aXZlIHtcbiAgICAgICAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoMXB4KTtcbiAgICAgICAgfVxuXG4gICAgICAgIC8vIFN0eWxlIHRoZSByZXNldCBidXR0b24gZGlmZmVyZW50bHlcbiAgICAgICAgJjpudGgtY2hpbGQoMikge1xuICAgICAgICAgIHdpZHRoOiBhdXRvO1xuICAgICAgICAgIHBhZGRpbmc6IDAgMTJweDtcbiAgICAgICAgICBmb250LXNpemU6IDE0cHg7XG4gICAgICAgIH1cbiAgICAgIH1cbiAgICB9XG4gIH1cbn1cbiJdfQ== */</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../../../../../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../../../../../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://quartz.jzhao.xyz/index.xml"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image" content="https://quartz.jzhao.xyz/09_公众号文章/迁移归档/gzh-2026-12-03/articles/2026-11-13-scslide-why-cell/article-og-image.webp"/><meta property="og:image:url" content="https://quartz.jzhao.xyz/09_公众号文章/迁移归档/gzh-2026-12-03/articles/2026-11-13-scslide-why-cell/article-og-image.webp"/><meta name="twitter:image" content="https://quartz.jzhao.xyz/09_公众号文章/迁移归档/gzh-2026-12-03/articles/2026-11-13-scslide-why-cell/article-og-image.webp"/><meta property="og:image:type" content="image/.webp"/></head><body data-slug="09_公众号文章/迁移归档/gzh-2026-12-03/articles/2026-11-13-scslide-why-cell/article"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="../../../../..">YGC</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="Reader mode"><title>Reader mode</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-404"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-404" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../../../../../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../../09_公众号文章/">09_公众号文章</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../../09_公众号文章/迁移归档/">迁移归档</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../../09_公众号文章/迁移归档/gzh-2026-12-03/">gzh 2026 12 03</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../../09_公众号文章/迁移归档/gzh-2026-12-03/articles/">articles</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../../09_公众号文章/迁移归档/gzh-2026-12-03/articles/2026-11-13-scslide-why-cell/">2026 11 13 scslide why cell</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>scSLIDE 凭什么发 Cell</a></div></nav><h1 class="article-title">scSLIDE 凭什么发 Cell</h1><p show-comma="true" class="content-meta"><time datetime="2026-11-13T00:00:00.000Z">Nov 13, 2026</time><span>20 min read</span></p></div></div><article class="popover-hint"><blockquote>
+<p>[!一句话版本：零件我一件件查过，六个全是现成的；连“样本 × 邻域”这张矩阵，Milo 2022 年就做过了。它上 Cell 靠两样：一个用标签监督出来的样本坐标，和两个 AD 队列的复现率从 17.8% 拉到 79.1%。软肋也有，最实在的那条藏在补充材料里。]</p>
+</blockquote>
+<p><img src="./assets/scslide-cell/cover.png" alt/></p>
+<p>有人问我，Seurat 6.0 里那个 scSLIDE，不就是数了数细胞，凭什么发 Cell。</p>
+<p>我第一反应是同意。</p>
+<p>一个方法，中间没有新统计量，没有新模型，就是把单细胞的数据变成一张样本级的表，凭什么。</p>
+<p>然后我把 61 页的 PDF 读完了，从投稿到接收十个月。读完，这个“凭什么”我还是想问，只是问的东西换了。</p>
+<p>我对“新方法”这三个字一直是打折的，见过太多把别人的算法在单细胞数据上跑一遍，改个函数名就当自己写了个包。这种事我吐槽过，不止一次。</p>
+<p>所以这次我先拆零件，一件一件找出处。</p>
+<h2 id="先把零件拆开">先把零件拆开<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#先把零件拆开" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>landmark 细胞用的是 leverage score 抽样，scLKME 那篇的东西（Yi and Stanley, 2023），作者自己引了。</p>
+<p>类型向的 embedding 交给 Azimuth，或者任何一次整合的结果，方法本身不挑。</p>
+<p>疾病向那个 embedding 用 CPLS。PLS 是 1986 年的教程。</p>
+<p>两个空间怎么合？WNN，Hao 2021 年那篇 Cell，也是他们组的。</p>
+<p>样本层降维用 diffusion map（Haghverdi 2015），<code>destiny</code> 包里现成的函数。</p>
+<p>最后那张 landmark × sample 的表，做卡方残差，列联表的教科书做法。</p>
+<p><img src="./assets/scslide-cell/parts.png" alt/></p>
+<p>统计上，它没有新估计量，没有渐近理论，没有 identifiability 那一套。这六件东西，我一件都没找到是他们自己发明的。</p>
+<p><strong>新意全在装配上。</strong></p>
+<p>所以它属于 paradigm paper。statistical method paper 一般是去 Nature Methods 的，两边的门不一样，这条分工这些年挺清楚。</p>
+<h2 id="平均和密度">平均和密度<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#平均和密度" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>样本不再是一个平均表达向量，而是它的细胞落在哪些状态附近、密度多少。</p>
+<p>这个差别得掰开说。pseudobulk 把一个人压成一个向量，能回答哪个基因在组间不同，回答不了这两个人在细胞构成上各自偏到哪边。</p>
+<p>换成密度之后，样本就成了可以聚类、可以排序、可以拟合轨迹的点。这是 pseudobulk 在结构上做不到的事，不是参数没调好。</p>
+<p>但这一步也不是它首创。scLKME 2023 年做的就是这件事，把每个样本表示成它细胞分布的核均值，landmark 抽样也是从那一篇借的。</p>
+<p>它加的东西在那一半监督轴上。WNN 是 2021 年就有的，把其中一个输入换成用疾病标签训出来的 PLS，这个组合才是增量。无监督空间里，严重度这类弱信号经常被细胞类型和批次盖住。</p>
+<p>我原以为密度就是它的全部价值，一个更好看的描述工具，给文章多一张图。这个判断直到 AD 那节才被推翻，不过先看完它的家谱。</p>
+<h2 id="早就有人这么干">早就有人这么干<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#早就有人这么干" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>往上游再走一步，这张矩阵本身也有更早的主人。</p>
+<p>Milo 2022 年就这么干了（Dann et al., Nat Biotechnol）：在 PC 空间建 kNN 图，围着随机抽的索引细胞圈一堆重叠邻域，数每个样本在每个邻域里落了多少细胞，得到一张样本 × 邻域的计数矩阵，然后用负二项 GLM 检验丰度差异。</p>
+<p>参考点怎么选不一样，Milo 随机抽，它按 leverage score 挑；邻域重不重叠也不一样。但把细胞摊到一组参考点上、按样本数数，这个动作是一样的。</p>
+<p>scSLIDE 自己的横评里也能看出来。它拿 Milo 比的时候，用的是 <code>makeNhoods()</code> 和 <code>countCells()</code> 拿到的中间矩阵，log 归一化、scale、算余弦距离，再去比样本预测。Milo 的差异丰度检验被整个扔掉了，只留下那张表。</p>
+<p>这么比不违规，要回答的问题是谁能表征样本。但读起来容易变成 scSLIDE 赢了 Milo。Milo 的主业是逐邻域检验，不是给样本排轨迹，两件事不在一条赛道上。</p>
+<p>监督那件事上一节说过，Milo 这边没有对应机制。它给什么 embedding 就用什么，通常是无监督的 PC 或者整合结果。</p>
+<p>矩阵的用处也不一样。Milo 逐邻域检验，输出 p 值和 logFC，能带协变量、能做多重校正，统计上是完整的；scSLIDE 把整张矩阵当成样本的坐标，降维、排序、拟合轨迹，推断留到下游用 pseudobulk 做。一个回答哪些邻域变了，一个回答这个病人排在哪个位置。</p>
+<p>零假设那边，Milo 更硬，负二项加 offset，测序深度和过度离散都建模进去了；scSLIDE 的卡方残差只是归一化，不是检验。</p>
+<p><img src="./assets/scslide-cell/milo-table.png" alt/></p>
+<p>最后一行是分水岭。如果只问样本表征该建在什么上面，我会选 Milo 那张带零假设的计数矩阵，而不是卡方残差。</p>
+<p>但它要的不是检验，是坐标。监督轴加坐标，这两样才是它跟 Milo、跟 scLKME 的分界。值不值，得看坐标换回来了什么。</p>
+<h2 id="三个旁证">三个旁证<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#三个旁证" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>AD 是主证，放到下一节。先看另外三个。</p>
+<p>COVID 用的是 COMBAT，78 个感染者加 10 个健康人，质控后四十九万九千个细胞。DC1 干净地把病例和对照分开；DC2 和发病时间相关（r = -0.46），跟严重度无关；DC3 反过来，是一条从轻到危的连续轴（p = 1.03×10⁻⁷）。两条轴互不相关，说明感染本身和感染的严重程度是两件事，这件事在 case-control 里会被搅成一团。</p>
+<p>斑马鱼是 ZSCAPE，1,025 个野生型胚胎，十八个时间点。</p>
+<p><img src="./assets/scslide-cell/evidence.png" alt/></p>
+<p>这一节有个我喜欢的设计，他们没把时间顺序喂给方法，只给了离散的时间点标签，而 diffusion map 自己把发育轨迹复原出来了，还是单调的，这种不靠先验自己长出顺序的事情，我每次看到都觉得舒服！</p>
+<p>同一个时间点内部还能分出伪阶段，22 hpf 的胚胎里，有一部分已经在表达 24 hpf 的成熟肌肉基因（ttn.1、ttn.2、mylpfa、mylpfb）。</p>
+<p>更巧的是它挑出了 24、30、36 hpf 的几个离群胚胎，去查元数据，发现这些胚胎的培养起始温度不一样。方法没被喂过温度，把它当成样本级的异常抓出来了。</p>
+<p>用得也克制，作者说这就像单细胞流程抓离群细胞，抓出来是为了删掉。</p>
+<p>第三个是扰动。CRISPR 敲除图谱，645 个胚胎，169 万个核，23 个靶基因。相关性矩阵不是按靶基因聚的，是按发育表型聚的。tbx1、hand2、phox2a、zc4h2 抱成一簇，对应心血管和咽弓发育；hoxb1a、mafba、egr2b、epha4a 另一簇，对应后脑分节。</p>
+<p>这些本来就是发育生物学里写好的东西，方法是自己找回来的。</p>
+<h2 id="两个队列">两个队列<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#两个队列" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>第四个系统是 AD，这条线才是胜负手。</p>
+<p>Psych-AD 299 个人做发现，SEA-AD 89 个人做复现（75 例 AD、14 例对照）。两边阈值一样，发现集 Bonferroni 0.05/30000，复现集名义 p ≤ 0.01。</p>
+<p><img src="./assets/scslide-cell/repro.png" alt/></p>
+<p>按 case-control 做差异表达，跨队列复现率中位 17.8%。</p>
+<p>换成轨迹 DE，全部显著基因 79.1%，只看效应量大于 0.5 个 log2FC 的那批，89.7%。</p>
+<p>17.8% 这个数不是我算的，是他们按 case-control 流程自己跑出来的。AD 单细胞复现性差，领域里吵了好几年，他们引的那几篇（包括自己 2025 年那篇 meta-analysis）都在说这件事。</p>
+<p>然后是最狠的一步，独立金标准。</p>
+<p>SEA-AD 每个样本都有神经病理评估，贝叶斯建模算出一个连续的伪进展分，CPS，由 pTau 神经元丰度、Aβ 斑块、星形胶质增生这些指标构成。这个分数是从病理切片来的，从来没喂给 scSLIDE。</p>
+<p>拟合出的轨迹和它相关 r = 0.67，p = 5.07×10⁻¹³。轨迹还和 CERAD 斑块负荷、认知评分对得上。</p>
+<p>分子层面的轨迹对上了病理层面的分期。用一个没进过模型的外部测量来验，这件事在方法文章里不常见。</p>
+<p>但这一验没有它看上去那么硬。</p>
+<p>它的 embedding 是用表型监督出来的，然后它又沿表型轴下结论。用疾病标签建坐标系，再证明样本沿这个坐标系分得开，这一半是构造出来的，不算发现。</p>
+<p>CPS 也没法把这一半洗白。它确实没进过拟合，可它和疾病标签本身相关，而入模的正是疾病标签。所以 r = 0.67 里哪一部分是捞出来的、哪一部分是画上去的，这篇文章分不开。</p>
+<p>分得开的证据在另外两处：同样诊断成 AD 的人，谁排前面谁排后面，标签里没有；轨迹上检出的那批基因，标签里也没有。</p>
+<p>基因这一层很具体。SNCA 在 case-control 里只是不显著的上调，放到轨迹上是 p = 9.89×10⁻⁹；微胶质里富集出 Rho GTPase 通路，作者直接写了一句，之前的 scRNA-seq 文章没报道过。</p>
+<p>比起 r = 0.67，我更信这两样。</p>
+<p>我原来的判断是，这种东西的价值在描述，不在功效。这一节把我说服了，用的是复现率和那批基因，不是漂亮图。<strong>它赢的不只是描述，还有可复现性。</strong></p>
+<p>他们还把对手的分数放到了自己图上。细胞类型优先级这一项，Augur 跨数据集只相关 0.26（p = 0.25，不显著），自己那套 TRADE 是 0.73，后头跟一句说明，Augur 限于二元比较，容易被组内异质带偏。这种摆法，在国内的方法稿里少见。</p>
+<h2 id="卡方那个坑">卡方那个坑<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#卡方那个坑" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>坐标这条路，代价在矩阵那一层。</p>
+<p>Milo 用负二项处理的那件事，它用卡方残差处理。残差只做归一化，没有零假设，两个前提也站不住。</p>
+<p>密度矩阵每一格，是某个 donor 的细胞落在某个 landmark 邻域里的计数。把每个 donor 的计数加起来，当成一张列联表去算期望，卡方的前提是行列独立。</p>
+<p>可同一个 donor 的细胞高度相关，这个前提本来就松。</p>
+<p>还有库深度。测得深的 donor，在每个 landmark 附近一起涨，卡方只把行的总量边缘化掉，这种系统性偏移消不掉。</p>
+<p>这两条我一开始以为就是全部问题了，翻补充材料才发现更麻烦的一件事。</p>
+<p>S12A 和 Table S5A 里承认，部分分析的 DC1 与细胞数有弱到中等相关。他们的解释是设计问题，某些队列在不同条件下测得深测得浅本来就不同，不是归一化的产物；AD 里那点相关反映的是已知事实，病得重的样本质量差。</p>
+<p>三个模拟场景里，DC 与细胞数都不相关，所以他们得出结论，不受 library size 影响。</p>
+<p>同一节又写，独立算的 CPS 也和细胞数相关（S12D）。</p>
+<p>那就有意思了。如果病理负荷本身跟测序深度纠缠，DC1 也跟测序深度纠缠，那 DC1 对上 CPS 就不能唯一地证明它抓的是病理。该做的是把细胞数当协变量回归掉，再看剩下多少相关。文里没有这一步。</p>
+<p>这不等于造假。只是没把最强的那个结论钉死。</p>
+<h2 id="没验的那档">没验的那档<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#没验的那档" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>它做了校准，这点我认。</p>
+<p>200 个合成样本，每个 500 到 1500 个细胞，跑 20 次。空模型下 FPR 全程贴着 α 线；只有丰度变化时不误报；只有表达变化时，中等以上效应的 TPR 和 precision 接近满分，弱效应如实偏低。</p>
+<p><img src="./assets/scslide-cell/calibration.png" alt/></p>
+<p>缺的是第四档，批次、供体结构、建库深度一起混进来的时候，它会不会把技术信号读成轨迹。</p>
+<p>这一档不是假设出来的。上面那条 DC1 与细胞数的相关，就是它在真实数据里长出来的样子。</p>
+<p>而 CRISPR 那节，他们自己撞上了这件事。目视检查 PC1 和 PC2，发现对照胚胎按版次聚集，于是加了一步 ComBat 式的校正，从版次对照里估一个批次向量回归掉，才继续往下走。</p>
+<p>风险是实的，只是没进模拟。</p>
+<h2 id="为什么是他们">为什么是他们<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#为什么是他们" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>这组人不是第一次定义默认。</p>
+<p>2019 年那篇定义了对象，2021 年那篇定义了整合，多数人的流程就是他们写的。所以他说分析单位该换，领域会听。</p>
+<p>这话不好听，但我自己的观察是，方法文章的引用曲线有一半由软件装机量决定。seurat-wrappers 上那些只包了一层的工具，活得比很多原创方法好，靠的不是算法。</p>
+<p>这不等于这篇是水。</p>
+<p>四个系统，七个数据集，两个独立 AD 队列，还有百万级规模和 16 个方法的横评。这个工作量，小实验室做不完。</p>
+<p>十一个函数直接进 Seurat v6 主包，一个 <code>PrepareSampleObject()</code> 从头跑到尾，两个完整 vignette，其中一个专讲百万级细胞的落盘流程。</p>
+<p>他们的方法是随软件一起交付的。同样的东西只挂 GitHub 上，我猜命运是 Genome Biology。</p>
+<h2 id="最后">最后<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#最后" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>这类文章能活多久，看范式，不看算法。</p>
+<p>三年后如果大家都在做样本级 embedding，没人会记得卡方残差那一步；如果没人做，它就是一篇引用不错的 Cell。</p>
+<p>判断会不会被接走，我看一个很具体的东西：下一个组做队列分析，Methods 里会不会写一句，我们用样本级 embedding 复核过 case-control 的结果。</p>
+<p>会写，就成了一半。</p>
+<p>COMBAT 的数据谁都能下。那篇报告的是 120 万细胞四核跑两小时，五十万细胞的 COMBAT 只会更快。验它的成本很低，这是好事，也是这类文章最容易被证伪的地方。</p>
+<p>你要是想自己验一遍，我建议先做这三件事。前两件只是改参数，第三件加一个协变量。</p>
+<ul>
+<li>landmark 取 5,000，<code>k.nn</code> 取 5，WNN 两个权重都是 0.5，这三个数是写死的。改一个再看结论稳不稳，就知道它有多脆。</li>
+<li>PLS 训练前每样本抽 3,000 到 4,000 个细胞，这是出厂设置，不是选项。换个 seed 重跑，看轨迹挪不挪。</li>
+<li>把细胞数当协变量加进去，再算一遍轨迹和 CPS 的相关。这个数要是掉得厉害，前面那些都得重看。</li>
+</ul>
+<p>我自己的结论是，它提对了问题，答案倒在其次。</p>
+<p>下一个组能不能在半年内把它证伪，我不知道。半年后回来看这个数据，比现在吵有用。</p>
+<p>你要是在做队列，把 COMBAT 下下来跑一遍，看看你的 case-control 结果到了轨迹上还剩多少。跑出来什么，留言说说。</p></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-119" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#先把零件拆开" data-for="先把零件拆开">先把零件拆开</a></li><li class="depth-0"><a href="#平均和密度" data-for="平均和密度">平均和密度</a></li><li class="depth-0"><a href="#早就有人这么干" data-for="早就有人这么干">早就有人这么干</a></li><li class="depth-0"><a href="#三个旁证" data-for="三个旁证">三个旁证</a></li><li class="depth-0"><a href="#两个队列" data-for="两个队列">两个队列</a></li><li class="depth-0"><a href="#卡方那个坑" data-for="卡方那个坑">卡方那个坑</a></li><li class="depth-0"><a href="#没验的那档" data-for="没验的那档">没验的那档</a></li><li class="depth-0"><a href="#为什么是他们" data-for="为什么是他们">为什么是他们</a></li><li class="depth-0"><a href="#最后" data-for="最后">最后</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><p>Content licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></p><ul><li><a href="https://github.com/jackyzha0/quartz">GitHub</a></li><li><a href="https://discord.gg/cRFFHYye7t">Discord Community</a></li></ul></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}container;content;isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../../../../../postscript.js" type="module" data-persist="true"></script></html>

@@ -1,0 +1,19 @@
+{
+  "dim": "20000x50000",
+  "nnz": 77847239,
+  "ram_dgc_mb": 895.9,
+  "write_h5_s": 31.16,
+  "size_h5_mb": 103,
+  "write_duck_s": 27.9,
+  "size_duck_mb": 128.4,
+  "colsums_mem": 0.225,
+  "colsums_h5": 4.109,
+  "colsums_duck": 14.372,
+  "slice_mem": 0.372,
+  "slice_h5": 2.905,
+  "slice_duck": 1.239,
+  "rowvars_mem": 0.333,
+  "rowvars_h5": 15.807,
+  "rowvars_duck": 0.245,
+  "airway_ok": true
+}

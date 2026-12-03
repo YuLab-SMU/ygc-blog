@@ -1,0 +1,80 @@
+[00:23:50]  building matrix...
+[00:24:46]  nnz=77,847,239, dgCMatrix 895.9 MB
+[00:24:46]  writing HDF5 (TENx)...
+[00:25:17]  writing DuckDB (coord)...
+[00:25:45]  write: h5 31.16s/103MB  duck 27.9s/128.4MB
+duckdb keeps downloaded extensions and secrets in a temporary directory:
+ℹ /tmp/dsh-remote-tmp/RtmpqAF5CP/duckdb
+This is removed when the R session ends.
+• Extensions are re-downloaded each session.
+• Secrets are lost.
+ℹ Run duckdb(shared_home = TRUE) (or create ~/.duckdb) to keep them (suitable for most users).
+ℹ Run duckdb(shared_home = FALSE) to accept the temporary directory (and silence this message).
+ℹ See ?duckdb_storage for details and alternatives.
+            used  (Mb) gc trigger    (Mb)   max used    (Mb)
+Ncells   7153320 382.1   12514864   668.4   12514864   668.4
+Vcells 129900424 991.1 1546441097 11798.5 2294892129 17508.7
+[00:25:46]  bench: colSums
+[00:26:49]  bench: slice 500 genes x all cells
+[00:27:08]  bench: rowVars
+[00:27:45]  correctness on airway...
+Loading required package: GenomicRanges
+Loading required package: Seqinfo
+Loading required package: Biobase
+Welcome to Bioconductor
+
+    Vignettes contain introductory material; view with
+    'browseVignettes()'. To cite Bioconductor, see
+    'citation("Biobase")', and for packages 'citation("pkgname")'.
+
+
+Attaching package: ‘Biobase’
+
+The following object is masked from ‘package:SparseArray’:
+
+    rowMedians
+
+The following object is masked from ‘package:MatrixGenerics’:
+
+    rowMedians
+
+The following objects are masked from ‘package:matrixStats’:
+
+    anyMissing, rowMedians
+
+The following object is masked from ‘package:bit64’:
+
+    cache
+
+<63677 x 8> sparse TENxMatrix object of type "double":
+                SRR1039508 SRR1039509 ... SRR1039520 SRR1039521
+ENSG00000000003        679        448   .        770        572
+ENSG00000000005          0          0   .          0          0
+ENSG00000000419        467        515   .        417        508
+ENSG00000000457        260        211   .        233        229
+ENSG00000000460         60         55   .         76         60
+            ...          .          .   .          .          .
+ENSG00000273489          0          0   .          0          0
+ENSG00000273490          0          0   .          0          0
+ENSG00000273491          0          0   .          0          0
+ENSG00000273492          0          0   .          0          0
+ENSG00000273493          0          0   .          0          0
+List of 17
+ $ dim         : chr "20000x50000"
+ $ nnz         : int 77847239
+ $ ram_dgc_mb  : num 896
+ $ write_h5_s  : num 31.2
+ $ size_h5_mb  : num 103
+ $ write_duck_s: num 27.9
+ $ size_duck_mb: num 128
+ $ colsums_mem : num 0.225
+ $ colsums_h5  : num 4.11
+ $ colsums_duck: num 14.4
+ $ slice_mem   : num 0.372
+ $ slice_h5    : num 2.9
+ $ slice_duck  : num 1.24
+ $ rowvars_mem : num 0.333
+ $ rowvars_h5  : num 15.8
+ $ rowvars_duck: num 0.245
+ $ airway_ok   : logi TRUE
+[00:27:48]  done

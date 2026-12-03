@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#F7F4EE"/>
+<text x="80" y="110" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="40" fill="#1F2A33" font-weight="bold" text-anchor="start">最硬的那个数：跨队列复现率</text>
+<text x="80" y="160" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#6B7A85" font-weight="normal" text-anchor="start">Psych-AD 做发现，SEA-AD 做复现。同一个金标准，两种建模。</text>
+<text x="390" y="346" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#1F2A33" font-weight="normal" text-anchor="end">case-control DE</text>
+<rect x="420" y="300" width="156.6" height="110" rx="4" fill="#B8B2A6"/>
+<text x="600.64" y="348" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="34" fill="#B8B2A6" font-weight="bold" text-anchor="start">17.8%</text>
+<text x="600.64" y="382" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#6B7A85" font-weight="normal" text-anchor="start">中位复现比例</text>
+<text x="390" y="496" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#1F2A33" font-weight="normal" text-anchor="end">轨迹 DE（|log2FC|≥0.5）</text>
+<rect x="420" y="450" width="789.4" height="110" rx="4" fill="#E07B39"/>
+<text x="1233.3600000000001" y="498" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="34" fill="#E07B39" font-weight="bold" text-anchor="start">89.7%</text>
+<text x="1233.3600000000001" y="532" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#6B7A85" font-weight="normal" text-anchor="start">效应量大的那批</text>
+<text x="390" y="646" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#1F2A33" font-weight="normal" text-anchor="end">轨迹 DE（全部显著基因）</text>
+<rect x="420" y="600" width="696.1" height="110" rx="4" fill="#2B6777"/>
+<text x="1140.08" y="648" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="34" fill="#2B6777" font-weight="bold" text-anchor="start">79.1%</text>
+<text x="1140.08" y="682" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#6B7A85" font-weight="normal" text-anchor="start">本文推荐口径</text>
+<line x1="420" y1="270" x2="420" y2="710" stroke="#D8D2C6" stroke-width="2"/>
+<rect x="80" y="770" width="1440" height="80" rx="8" fill="#FFF3E6" stroke="#E07B39" stroke-width="2"/>
+<text x="110" y="822" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="22" fill="#1F2A33" font-weight="normal" text-anchor="start">阈值统一：发现集 Bonferroni 0.05/30000，复现集名义 p≤0.01 且方向一致。两边口径一样，差只在建模方式。</text>
+</svg>

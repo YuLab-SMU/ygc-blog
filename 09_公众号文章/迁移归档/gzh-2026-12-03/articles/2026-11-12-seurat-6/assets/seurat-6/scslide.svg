@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#F7F4EE"/>
+<text x="80" y="110" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="40" fill="#1F2A33" font-weight="bold" text-anchor="start" opacity="1.0">scSLIDE：把每个样本变成一张密度地图</text>
+<text x="80" y="160" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#6B7A85" font-weight="normal" text-anchor="start" opacity="1.0">分析单位从细胞换成样本，细胞只用来估计密度。</text>
+<rect x="80" y="300" width="320" height="230" rx="8" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="2"/>
+<text x="102" y="342" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#1F2A33" font-weight="bold" text-anchor="start" opacity="1.0">细胞 × 样本</text>
+<text x="102" y="374" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="17" fill="#6B7A85" font-weight="normal" text-anchor="start" opacity="1.0">78+10 个 donor，五十万细胞</text>
+<rect x="460" y="300" width="320" height="230" rx="8" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="2"/>
+<text x="482" y="342" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#1F2A33" font-weight="bold" text-anchor="start" opacity="1.0">5,000 个 landmark</text>
+<text x="482" y="374" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="17" fill="#6B7A85" font-weight="normal" text-anchor="start" opacity="1.0">leverage score 挑出来</text>
+<rect x="840" y="300" width="320" height="230" rx="8" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="2"/>
+<text x="862" y="342" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#1F2A33" font-weight="bold" text-anchor="start" opacity="1.0">连到最近的 landmark</text>
+<text x="862" y="374" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="17" fill="#6B7A85" font-weight="normal" text-anchor="start" opacity="1.0">类型 embedding + 疾病 embedding</text>
+<rect x="1220" y="300" width="320" height="230" rx="8" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="2"/>
+<text x="1242" y="342" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#1F2A33" font-weight="bold" text-anchor="start" opacity="1.0">landmark × sample</text>
+<text x="1242" y="374" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="17" fill="#6B7A85" font-weight="normal" text-anchor="start" opacity="1.0">每个样本的细胞密度</text>
+<circle cx="171.9" cy="459.0" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="206.2" cy="464.4" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="272.7" cy="415.9" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="113.4" cy="485.4" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="177.4" cy="431.1" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="368.9" cy="452.3" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="327.5" cy="452.9" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="276.2" cy="423.6" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="275.1" cy="488.1" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="246.0" cy="476.7" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="284.6" cy="415.8" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="307.1" cy="463.2" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="188.3" cy="412.8" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="335.0" cy="452.5" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="296.9" cy="489.1" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="295.7" cy="492.9" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="212.7" cy="482.1" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="225.6" cy="494.2" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="338.5" cy="418.8" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="145.4" cy="429.5" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="361.0" cy="449.3" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="272.9" cy="437.1" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="241.9" cy="444.7" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="201.2" cy="462.7" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="261.9" cy="491.4" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="287.3" cy="493.6" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="332.7" cy="499.2" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="284.5" cy="424.7" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="333.8" cy="496.8" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="345.2" cy="461.2" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="295.6" cy="429.0" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="326.2" cy="461.6" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="184.1" cy="415.7" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="332.0" cy="499.1" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="133.0" cy="482.1" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="216.7" cy="423.6" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="186.4" cy="479.2" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="336.9" cy="414.0" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="269.8" cy="414.0" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="296.8" cy="439.8" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="339.0" cy="498.3" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="241.4" cy="499.9" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="190.5" cy="416.9" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="265.9" cy="412.8" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="161.3" cy="446.7" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="268.7" cy="424.1" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="121.0" cy="488.1" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="191.6" cy="496.3" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="343.1" cy="444.0" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="229.7" cy="456.8" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="277.4" cy="463.6" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="255.4" cy="465.8" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="354.6" cy="455.6" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="222.1" cy="474.8" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="171.8" cy="437.1" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="364.2" cy="456.9" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="252.6" cy="411.0" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="218.0" cy="462.2" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="115.2" cy="465.4" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="274.4" cy="415.4" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="273.1" cy="452.0" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="286.6" cy="441.7" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="293.8" cy="476.4" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="115.8" cy="415.5" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="285.8" cy="496.7" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="175.3" cy="451.1" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="264.1" cy="438.8" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="204.6" cy="438.1" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="206.0" cy="463.6" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="188.1" cy="443.9" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="310.8" cy="412.4" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="258.0" cy="476.2" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="190.6" cy="430.0" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="319.0" cy="431.5" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="158.7" cy="449.2" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="291.5" cy="419.2" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="193.7" cy="440.0" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="326.7" cy="449.5" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="332.4" cy="425.2" r="2.6" fill="#2B6777" opacity="0.35"/>
+<circle cx="197.5" cy="468.5" r="2.6" fill="#2B6777" opacity="0.35"/>
+<rect x="500" y="415" width="12" height="12" rx="2" fill="#E07B39" opacity="0.45"/>
+<rect x="540" y="415" width="12" height="12" rx="2" fill="#E07B39" opacity="0.45"/>
+<rect x="580" y="415" width="12" height="12" rx="2" fill="#E07B39" opacity="0.45"/>
+<rect x="620" y="415" width="12" height="12" rx="2" fill="#E07B39" opacity="0.45"/>
+<rect x="660" y="415" width="12" height="12" rx="2" fill="#E07B39" opacity="0.45"/>
+<rect x="700" y="415" width="12" height="12" rx="2" fill="#E07B39" opacity="0.45"/>
+<rect x="500" y="441" width="12" height="12" rx="2" fill="#E07B39" opacity="0.55"/>
+<rect x="540" y="441" width="12" height="12" rx="2" fill="#E07B39" opacity="0.55"/>
+<rect x="580" y="441" width="12" height="12" rx="2" fill="#E07B39" opacity="0.55"/>
+<rect x="620" y="441" width="12" height="12" rx="2" fill="#E07B39" opacity="0.55"/>
+<rect x="660" y="441" width="12" height="12" rx="2" fill="#E07B39" opacity="0.55"/>
+<rect x="700" y="441" width="12" height="12" rx="2" fill="#E07B39" opacity="0.55"/>
+<rect x="500" y="467" width="12" height="12" rx="2" fill="#E07B39" opacity="0.65"/>
+<rect x="540" y="467" width="12" height="12" rx="2" fill="#E07B39" opacity="0.65"/>
+<rect x="580" y="467" width="12" height="12" rx="2" fill="#E07B39" opacity="0.65"/>
+<rect x="620" y="467" width="12" height="12" rx="2" fill="#E07B39" opacity="0.65"/>
+<rect x="660" y="467" width="12" height="12" rx="2" fill="#E07B39" opacity="0.65"/>
+<rect x="700" y="467" width="12" height="12" rx="2" fill="#E07B39" opacity="0.65"/>
+<rect x="500" y="493" width="12" height="12" rx="2" fill="#E07B39" opacity="0.75"/>
+<rect x="540" y="493" width="12" height="12" rx="2" fill="#E07B39" opacity="0.75"/>
+<rect x="580" y="493" width="12" height="12" rx="2" fill="#E07B39" opacity="0.75"/>
+<rect x="620" y="493" width="12" height="12" rx="2" fill="#E07B39" opacity="0.75"/>
+<rect x="660" y="493" width="12" height="12" rx="2" fill="#E07B39" opacity="0.75"/>
+<rect x="700" y="493" width="12" height="12" rx="2" fill="#E07B39" opacity="0.75"/>
+<rect x="870" y="415" width="250" height="26" rx="4" fill="#2B6777" opacity="0.75"/>
+<rect x="870" y="455" width="250" height="26" rx="4" fill="#E07B39" opacity="0.75"/>
+<text x="870" y="500" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="17" fill="#6B7A85" font-weight="normal" text-anchor="start" opacity="1.0">类型 50% + 疾病 50%</text>
+<rect x="1250" y="408" width="24" height="18" rx="2" fill="#2B6777" opacity="0.08"/>
+<rect x="1278" y="408" width="24" height="18" rx="2" fill="#2B6777" opacity="0.58"/>
+<rect x="1306" y="408" width="24" height="18" rx="2" fill="#2B6777" opacity="0.38"/>
+<rect x="1334" y="408" width="24" height="18" rx="2" fill="#2B6777" opacity="0.18"/>
+<rect x="1362" y="408" width="24" height="18" rx="2" fill="#2B6777" opacity="0.68"/>
+<rect x="1390" y="408" width="24" height="18" rx="2" fill="#2B6777" opacity="0.48"/>
+<rect x="1418" y="408" width="24" height="18" rx="2" fill="#2B6777" opacity="0.28"/>
+<rect x="1446" y="408" width="24" height="18" rx="2" fill="#2B6777" opacity="0.08"/>
+<rect x="1250" y="430" width="24" height="18" rx="2" fill="#2B6777" opacity="0.38"/>
+<rect x="1278" y="430" width="24" height="18" rx="2" fill="#2B6777" opacity="0.18"/>
+<rect x="1306" y="430" width="24" height="18" rx="2" fill="#2B6777" opacity="0.68"/>
+<rect x="1334" y="430" width="24" height="18" rx="2" fill="#2B6777" opacity="0.48"/>
+<rect x="1362" y="430" width="24" height="18" rx="2" fill="#2B6777" opacity="0.28"/>
+<rect x="1390" y="430" width="24" height="18" rx="2" fill="#2B6777" opacity="0.08"/>
+<rect x="1418" y="430" width="24" height="18" rx="2" fill="#2B6777" opacity="0.58"/>
+<rect x="1446" y="430" width="24" height="18" rx="2" fill="#2B6777" opacity="0.38"/>
+<rect x="1250" y="452" width="24" height="18" rx="2" fill="#2B6777" opacity="0.68"/>
+<rect x="1278" y="452" width="24" height="18" rx="2" fill="#2B6777" opacity="0.48"/>
+<rect x="1306" y="452" width="24" height="18" rx="2" fill="#2B6777" opacity="0.28"/>
+<rect x="1334" y="452" width="24" height="18" rx="2" fill="#2B6777" opacity="0.08"/>
+<rect x="1362" y="452" width="24" height="18" rx="2" fill="#2B6777" opacity="0.58"/>
+<rect x="1390" y="452" width="24" height="18" rx="2" fill="#2B6777" opacity="0.38"/>
+<rect x="1418" y="452" width="24" height="18" rx="2" fill="#2B6777" opacity="0.18"/>
+<rect x="1446" y="452" width="24" height="18" rx="2" fill="#2B6777" opacity="0.68"/>
+<rect x="1250" y="474" width="24" height="18" rx="2" fill="#2B6777" opacity="0.28"/>
+<rect x="1278" y="474" width="24" height="18" rx="2" fill="#2B6777" opacity="0.08"/>
+<rect x="1306" y="474" width="24" height="18" rx="2" fill="#2B6777" opacity="0.58"/>
+<rect x="1334" y="474" width="24" height="18" rx="2" fill="#2B6777" opacity="0.38"/>
+<rect x="1362" y="474" width="24" height="18" rx="2" fill="#2B6777" opacity="0.18"/>
+<rect x="1390" y="474" width="24" height="18" rx="2" fill="#2B6777" opacity="0.68"/>
+<rect x="1418" y="474" width="24" height="18" rx="2" fill="#2B6777" opacity="0.48"/>
+<rect x="1446" y="474" width="24" height="18" rx="2" fill="#2B6777" opacity="0.28"/>
+<rect x="1250" y="496" width="24" height="18" rx="2" fill="#2B6777" opacity="0.58"/>
+<rect x="1278" y="496" width="24" height="18" rx="2" fill="#2B6777" opacity="0.38"/>
+<rect x="1306" y="496" width="24" height="18" rx="2" fill="#2B6777" opacity="0.18"/>
+<rect x="1334" y="496" width="24" height="18" rx="2" fill="#2B6777" opacity="0.68"/>
+<rect x="1362" y="496" width="24" height="18" rx="2" fill="#2B6777" opacity="0.48"/>
+<rect x="1390" y="496" width="24" height="18" rx="2" fill="#2B6777" opacity="0.28"/>
+<rect x="1418" y="496" width="24" height="18" rx="2" fill="#2B6777" opacity="0.08"/>
+<rect x="1446" y="496" width="24" height="18" rx="2" fill="#2B6777" opacity="0.58"/>
+<line x1="412" y1="415.0" x2="446" y2="415.0" stroke="#6B7A85" stroke-width="3"/>
+<polygon points="446,415.0 436,407.0 436,423.0" fill="#6B7A85"/>
+<line x1="792" y1="415.0" x2="826" y2="415.0" stroke="#6B7A85" stroke-width="3"/>
+<polygon points="826,415.0 816,407.0 816,423.0" fill="#6B7A85"/>
+<line x1="1172" y1="415.0" x2="1206" y2="415.0" stroke="#6B7A85" stroke-width="3"/>
+<polygon points="1206,415.0 1196,407.0 1196,423.0" fill="#6B7A85"/>
+<rect x="80" y="620" width="1460" height="120" rx="8" fill="#FFF3E6" stroke="#E07B39" stroke-width="2"/>
+<text x="110" y="672" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="26" fill="#1F2A33" font-weight="bold" text-anchor="start" opacity="1.0">样本层 diffusion map</text>
+<text x="110" y="712" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="21" fill="#6B7A85" font-weight="normal" text-anchor="start" opacity="1.0">样本聚类　·　伪时间轨迹　·　沿轨迹的差异表达（负二项回归，glmGamPoi）</text>
+<text x="80" y="810" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#6B7A85" font-weight="normal" text-anchor="start" opacity="1.0">方法：Jiang et al., Cell 2027。2025-12-09 投稿，2026-10-09 接收。四个系统：COVID、AD 双队列、斑马鱼胚胎、CRISPR 敲除图谱。</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#F7F4EE"/>
+<text x="80" y="110" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="40" fill="#1F2A33" font-weight="bold" text-anchor="start">模拟验了三件事，没验第四件</text>
+<text x="80" y="160" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#6B7A85" font-weight="normal" text-anchor="start">200 个合成样本 × 20 次重复，把样本标签打乱以清除真实信号。</text>
+<rect x="80" y="240" width="340" height="360" rx="8" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="2"/>
+<text x="104" y="296" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="25" fill="#1F2A33" font-weight="bold" text-anchor="start">1 空模型</text>
+<text x="104" y="336" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#6B7A85" font-weight="normal" text-anchor="start">不引入任何效应</text>
+<text x="104" y="400" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#1F2A33" font-weight="normal" text-anchor="start">FPR 全程贴着 α 线</text>
+<rect x="104" y="540" width="140" height="44" rx="6" fill="#2B6777"/>
+<text x="174" y="570" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="22" fill="#FFFFFF" font-weight="bold" text-anchor="middle">通过</text>
+<rect x="450" y="240" width="340" height="360" rx="8" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="2"/>
+<text x="474" y="296" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="25" fill="#1F2A33" font-weight="bold" text-anchor="start">2 只有丰度变化</text>
+<text x="474" y="336" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#6B7A85" font-weight="normal" text-anchor="start">两类细胞 ±0.5 log2FC</text>
+<text x="474" y="400" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#1F2A33" font-weight="normal" text-anchor="start">受影响与未受影响细胞都不</text>
+<text x="474" y="434" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#1F2A33" font-weight="normal" text-anchor="start">误报</text>
+<rect x="474" y="540" width="140" height="44" rx="6" fill="#2B6777"/>
+<text x="544" y="570" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="22" fill="#FFFFFF" font-weight="bold" text-anchor="middle">通过</text>
+<rect x="820" y="240" width="340" height="360" rx="8" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="2"/>
+<text x="844" y="296" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="25" fill="#1F2A33" font-weight="bold" text-anchor="start">3 只有表达变化</text>
+<text x="844" y="336" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#6B7A85" font-weight="normal" text-anchor="start">1000 基因分五个效应档</text>
+<text x="844" y="400" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#1F2A33" font-weight="normal" text-anchor="start">中等以上效应 TPR 近</text>
+<text x="844" y="434" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#1F2A33" font-weight="normal" text-anchor="start">满，弱效应如实偏低</text>
+<rect x="844" y="540" width="140" height="44" rx="6" fill="#2B6777"/>
+<text x="914" y="570" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="22" fill="#FFFFFF" font-weight="bold" text-anchor="middle">通过</text>
+<rect x="1190" y="240" width="340" height="360" rx="8" fill="#FFF3E6" stroke="#E07B39" stroke-width="2"/>
+<text x="1214" y="296" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="25" fill="#1F2A33" font-weight="bold" text-anchor="start">4 真实技术混杂</text>
+<text x="1214" y="336" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#6B7A85" font-weight="normal" text-anchor="start">批次、供体结构、建库深度</text>
+<text x="1214" y="400" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#1F2A33" font-weight="normal" text-anchor="start">正文没有这一档</text>
+<rect x="1214" y="540" width="140" height="44" rx="6" fill="#E07B39"/>
+<text x="1284" y="570" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="22" fill="#FFFFFF" font-weight="bold" text-anchor="middle">缺失</text>
+<text x="80" y="700" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#1F2A33" font-weight="normal" text-anchor="start">有意思的是他们自己承认的那一条：CRISPR 数据集里，对照胚胎先出现了版次聚集，</text>
+<text x="80" y="740" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#1F2A33" font-weight="normal" text-anchor="start">于是加了一步 ComBat 式的校正才往下走。这个风险是实的，只是没进模拟。</text>
+<text x="80" y="820" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#6B7A85" font-weight="normal" text-anchor="start">来源：STAR Methods「Evaluating specificity and robustness」与 ZSCAPE CRISPR 一节。</text>
+</svg>

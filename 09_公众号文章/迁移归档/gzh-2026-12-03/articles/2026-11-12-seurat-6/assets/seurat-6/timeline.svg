@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#F7F4EE"/>
+<text x="80" y="110" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="40" fill="#1F2A33" font-weight="bold" text-anchor="start" opacity="1.0">两次发布之间隔了多久</text>
+<text x="80" y="160" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#6B7A85" font-weight="normal" text-anchor="start" opacity="1.0">版本间隔（月）。最后一条只有五周。</text>
+<text x="310" y="314" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="28" fill="#1F2A33" font-weight="normal" text-anchor="end" opacity="1.0">5.0 → 5.3</text>
+<rect x="340" y="270" width="990.0" height="64" rx="4" fill="#2B6777" opacity="0.85"/>
+<text x="1350.0" y="314" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="26" fill="#6B7A85" font-weight="normal" text-anchor="start" opacity="1.0">18 个月</text>
+<text x="310" y="418" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="28" fill="#1F2A33" font-weight="normal" text-anchor="end" opacity="1.0">5.3 → 5.4</text>
+<rect x="340" y="374" width="440.0" height="64" rx="4" fill="#2B6777" opacity="0.85"/>
+<text x="800.0" y="418" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="26" fill="#6B7A85" font-weight="normal" text-anchor="start" opacity="1.0">8 个月</text>
+<text x="310" y="522" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="28" fill="#1F2A33" font-weight="normal" text-anchor="end" opacity="1.0">5.4 → 5.5</text>
+<rect x="340" y="478" width="220.0" height="64" rx="4" fill="#2B6777" opacity="0.85"/>
+<text x="580.0" y="522" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="26" fill="#6B7A85" font-weight="normal" text-anchor="start" opacity="1.0">4 个月</text>
+<text x="310" y="626" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="28" fill="#1F2A33" font-weight="normal" text-anchor="end" opacity="1.0">5.5 → 5.6</text>
+<rect x="340" y="582" width="330.0" height="64" rx="4" fill="#2B6777" opacity="0.85"/>
+<text x="690.0" y="626" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="26" fill="#6B7A85" font-weight="normal" text-anchor="start" opacity="1.0">6 个月</text>
+<text x="310" y="730" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="28" fill="#1F2A33" font-weight="normal" text-anchor="end" opacity="1.0">5.6 → 6.0</text>
+<rect x="340" y="686" width="66.0" height="64" rx="4" fill="#E07B39" opacity="1"/>
+<text x="426.0" y="730" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="26" fill="#E07B39" font-weight="bold" text-anchor="start" opacity="1.0">5 周</text>
+<line x1="340" y1="240" x2="340" y2="750" stroke="#D8D2C6" stroke-width="2"/>
+<text x="80" y="800" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#6B7A85" font-weight="normal" text-anchor="start" opacity="1.0">对象模型没动：SeuratObject 仍是 5.4.0（2026-04）。</text>
+<text x="80" y="840" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#6B7A85" font-weight="normal" text-anchor="start" opacity="0.8">数据来源：CRAN 与 GitHub release 日期。</text>
+</svg>

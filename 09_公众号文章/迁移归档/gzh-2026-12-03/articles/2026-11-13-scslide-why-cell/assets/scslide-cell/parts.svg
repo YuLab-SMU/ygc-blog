@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#F7F4EE"/>
+<text x="80" y="110" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="40" fill="#1F2A33" font-weight="bold" text-anchor="start">零件全是现成的，换的是装配图</text>
+<text x="80" y="160" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#6B7A85" font-weight="normal" text-anchor="start">scSLIDE 的六个组件，每一个都能找到出处。</text>
+<rect x="80" y="230" width="900" height="76" rx="8" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="2"/>
+<text x="110" y="264" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#1F2A33" font-weight="bold" text-anchor="start">landmark 细胞</text>
+<text x="110" y="292" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#6B7A85" font-weight="normal" text-anchor="start">leverage score 抽样</text>
+<text x="560" y="278" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#2B6777" font-weight="normal" text-anchor="start">scLKME (Yi and Stanley 2023)</text>
+<rect x="80" y="322" width="900" height="76" rx="8" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="2"/>
+<text x="110" y="356" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#1F2A33" font-weight="bold" text-anchor="start">类型向 embedding</text>
+<text x="110" y="384" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#6B7A85" font-weight="normal" text-anchor="start">参考映射 / 整合</text>
+<text x="560" y="370" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#2B6777" font-weight="normal" text-anchor="start">Azimuth, Seurat 自家</text>
+<rect x="80" y="414" width="900" height="76" rx="8" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="2"/>
+<text x="110" y="448" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#1F2A33" font-weight="bold" text-anchor="start">疾病向 embedding</text>
+<text x="110" y="476" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#6B7A85" font-weight="normal" text-anchor="start">CPLS 监督降维</text>
+<text x="560" y="462" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#2B6777" font-weight="normal" text-anchor="start">Wold 1986 的 PLS</text>
+<rect x="80" y="506" width="900" height="76" rx="8" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="2"/>
+<text x="110" y="540" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#1F2A33" font-weight="bold" text-anchor="start">两个空间合并</text>
+<text x="110" y="568" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#6B7A85" font-weight="normal" text-anchor="start">固定权重 0.5 + 0.5</text>
+<text x="560" y="554" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#2B6777" font-weight="normal" text-anchor="start">WNN, Hao 2021 Cell</text>
+<rect x="80" y="598" width="900" height="76" rx="8" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="2"/>
+<text x="110" y="632" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#1F2A33" font-weight="bold" text-anchor="start">样本层降维</text>
+<text x="110" y="660" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#6B7A85" font-weight="normal" text-anchor="start">diffusion map</text>
+<text x="560" y="646" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#2B6777" font-weight="normal" text-anchor="start">Haghverdi 2015；destiny 包</text>
+<rect x="80" y="690" width="900" height="76" rx="8" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="2"/>
+<text x="110" y="724" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#1F2A33" font-weight="bold" text-anchor="start">密度归一化</text>
+<text x="110" y="752" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#6B7A85" font-weight="normal" text-anchor="start">卡方残差</text>
+<text x="560" y="738" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#2B6777" font-weight="normal" text-anchor="start">列联表的教科书做法</text>
+<rect x="1020" y="230" width="500" height="468" rx="8" fill="#FFF3E6" stroke="#E07B39" stroke-width="2"/>
+<text x="1050" y="285" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="26" fill="#E07B39" font-weight="bold" text-anchor="start">真正新的一件事</text>
+<text x="1050" y="340" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="34" fill="#1F2A33" font-weight="bold" text-anchor="start">表征的选择</text>
+<text x="1050" y="395" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="21" fill="#1F2A33" font-weight="normal" text-anchor="start">样本 = 它的细胞落在哪些状态附近、</text>
+<text x="1050" y="428" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="21" fill="#1F2A33" font-weight="normal" text-anchor="start">密度多少，而不是平均表达向量。</text>
+<text x="1050" y="495" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#6B7A85" font-weight="normal" text-anchor="start">pseudobulk 答不了的问题：</text>
+<text x="1050" y="528" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#1F2A33" font-weight="normal" text-anchor="start">这两个人在细胞组成上差在哪。</text>
+<text x="1050" y="595" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#1F2A33" font-weight="normal" text-anchor="start">所以样本能排成连续轨迹，</text>
+<text x="1050" y="628" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#1F2A33" font-weight="normal" text-anchor="start">而不是只分成两组。</text>
+<text x="80" y="790" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#6B7A85" font-weight="normal" text-anchor="start">数据：Jiang et al., Cell 2027 正文与 STAR Methods。</text>
+</svg>

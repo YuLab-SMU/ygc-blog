@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#F7F4EE"/>
+<text x="80" y="110" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="40" fill="#1F2A33" font-weight="bold" text-anchor="start">它端上桌的证据，不是一个数据集</text>
+<text x="80" y="160" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="24" fill="#6B7A85" font-weight="normal" text-anchor="start">四个系统、七个数据集，每个都配了独立验证。</text>
+<rect x="80" y="230" width="355" height="480" rx="8" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="2"/>
+<rect x="80" y="230" width="355" height="8" fill="#2B6777"/>
+<text x="104" y="292" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="27" fill="#1F2A33" font-weight="bold" text-anchor="start">COVID-19</text>
+<text x="104" y="326" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#6B7A85" font-weight="normal" text-anchor="start">COMBAT 78+10 donor</text>
+<text x="104" y="356" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#6B7A85" font-weight="normal" text-anchor="start">质控后约 50 万细胞</text>
+<circle cx="110" cy="404" r="4" fill="#2B6777"/>
+<text x="128" y="410" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#1F2A33" font-weight="normal" text-anchor="start">DC1 分病例对照</text>
+<circle cx="110" cy="450" r="4" fill="#2B6777"/>
+<text x="128" y="456" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#1F2A33" font-weight="normal" text-anchor="start">DC2 对发病时间 r=-0.46</text>
+<circle cx="110" cy="496" r="4" fill="#2B6777"/>
+<text x="128" y="502" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#1F2A33" font-weight="normal" text-anchor="start">DC3 分轻重症 p=1e-7</text>
+<text x="104" y="665" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="18" fill="#2B6777" font-weight="bold" text-anchor="start">独立金标准验证</text>
+<rect x="465" y="230" width="355" height="480" rx="8" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="2"/>
+<rect x="465" y="230" width="355" height="8" fill="#E07B39"/>
+<text x="489" y="292" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="27" fill="#1F2A33" font-weight="bold" text-anchor="start">阿尔茨海默</text>
+<text x="489" y="326" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#6B7A85" font-weight="normal" text-anchor="start">SEA-AD ↔ Psych-AD</text>
+<text x="489" y="356" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#6B7A85" font-weight="normal" text-anchor="start">各约 130 / 120 万核</text>
+<circle cx="495" cy="404" r="4" fill="#E07B39"/>
+<text x="513" y="410" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#1F2A33" font-weight="normal" text-anchor="start">轨迹 vs CPS r=0.67</text>
+<circle cx="495" cy="450" r="4" fill="#E07B39"/>
+<text x="513" y="456" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#1F2A33" font-weight="normal" text-anchor="start">复现率 17.8% → 79.1%</text>
+<circle cx="495" cy="496" r="4" fill="#E07B39"/>
+<text x="513" y="502" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#1F2A33" font-weight="normal" text-anchor="start">SNCA 由不显著变显著</text>
+<text x="489" y="665" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="18" fill="#E07B39" font-weight="bold" text-anchor="start">独立金标准验证</text>
+<rect x="850" y="230" width="355" height="480" rx="8" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="2"/>
+<rect x="850" y="230" width="355" height="8" fill="#2B6777"/>
+<text x="874" y="292" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="27" fill="#1F2A33" font-weight="bold" text-anchor="start">斑马鱼发育</text>
+<text x="874" y="326" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#6B7A85" font-weight="normal" text-anchor="start">ZSCAPE 1,025 胚胎</text>
+<text x="874" y="356" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#6B7A85" font-weight="normal" text-anchor="start">53 万核、18 个时间点</text>
+<circle cx="880" cy="404" r="4" fill="#2B6777"/>
+<text x="898" y="410" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#1F2A33" font-weight="normal" text-anchor="start">未喂时间顺序也复原</text>
+<circle cx="880" cy="450" r="4" fill="#2B6777"/>
+<text x="898" y="456" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#1F2A33" font-weight="normal" text-anchor="start">同时间点内分伪阶段</text>
+<circle cx="880" cy="496" r="4" fill="#2B6777"/>
+<text x="898" y="502" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#1F2A33" font-weight="normal" text-anchor="start">挑出培养温度异常的胚胎</text>
+<text x="874" y="665" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="18" fill="#2B6777" font-weight="bold" text-anchor="start">独立金标准验证</text>
+<rect x="1235" y="230" width="355" height="480" rx="8" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="2"/>
+<rect x="1235" y="230" width="355" height="8" fill="#E07B39"/>
+<text x="1259" y="292" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="27" fill="#1F2A33" font-weight="bold" text-anchor="start">CRISPR 敲除</text>
+<text x="1259" y="326" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#6B7A85" font-weight="normal" text-anchor="start">ZSCAPE 645 胚胎</text>
+<text x="1259" y="356" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#6B7A85" font-weight="normal" text-anchor="start">170 万核、23 个靶基因</text>
+<circle cx="1265" cy="404" r="4" fill="#E07B39"/>
+<text x="1283" y="410" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#1F2A33" font-weight="normal" text-anchor="start">按表型聚类而非靶基因</text>
+<circle cx="1265" cy="450" r="4" fill="#E07B39"/>
+<text x="1283" y="456" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#1F2A33" font-weight="normal" text-anchor="start">tbx1/hand2/phox2a 同心簇</text>
+<circle cx="1265" cy="496" r="4" fill="#E07B39"/>
+<text x="1283" y="502" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="19" fill="#1F2A33" font-weight="normal" text-anchor="start">找回已知低效 sgRNA</text>
+<text x="1259" y="665" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="18" fill="#E07B39" font-weight="bold" text-anchor="start">独立金标准验证</text>
+<text x="80" y="790" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#6B7A85" font-weight="normal" text-anchor="start">另有一个 CRISPRi Perturb-seq（138 个 sgRNA）做扰动梯度的小场景。</text>
+<text x="80" y="828" font-family="Noto Sans CJK SC, Noto Sans CJK SC Regular, sans-serif" font-size="20" fill="#6B7A85" font-weight="normal" text-anchor="start">数字取自正文与各 figure legend。</text>
+</svg>
