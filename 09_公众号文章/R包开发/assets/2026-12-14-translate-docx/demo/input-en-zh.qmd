@@ -1,0 +1,20 @@
+---
+title: "Cell Biology"
+author: "YGC"
+---
+
+# 引言
+
+细胞是生命的基本单位。它可以作为单细胞存在，也可以作为多细胞生物的一部分存在。
+
+```{r}
+library(fanyi)
+translate("hello", from = "en", to = "zh")
+```
+
+| Gene | Function |
+|------|----------|
+| CCR7 | T cell migration |
+| CD3E | T cell receptor |
+
+我们在这个实验室研究基因功能。

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F4EE"/>
+
+  <text x="60" y="78" font-family="Noto Sans CJK SC" font-size="34" font-weight="700" fill="#1F2A33">查 cell，两条路拿回来的东西</text>
+  <text x="60" y="118" font-family="Noto Sans CJK SC" font-size="21" fill="#6B7A85">有道那条 API 路子只给一行，食之无味；大模型现场写一整条</text>
+  <line x1="60" y1="142" x2="1540" y2="142" stroke="#D8D2C6" stroke-width="2"/>
+
+  <rect x="60" y="186" width="700" height="420" rx="14" fill="#FFFFFF" stroke="#6B7A85" stroke-width="3"/>
+  <text x="90" y="230" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#6B7A85">engine = "youdao"（爬回来的）</text>
+  <line x1="90" y1="248" x2="730" y2="248" stroke="#E4E0D7" stroke-width="2"/>
+  <text x="90" y="300" font-family="Noto Sans CJK SC" font-size="19" fill="#4A5A66">Explains: 细胞</text>
+  <text x="90" y="344" font-family="Noto Sans CJK SC" font-size="19" fill="#4A5A66">Web: https://dict.youdao.com/...</text>
+  <line x1="90" y1="376" x2="730" y2="376" stroke="#E4E0D7" stroke-width="2"/>
+  <text x="90" y="424" font-family="Noto Sans CJK SC" font-size="18" fill="#6B7A85">要申请 appid、填 key、盯调用额度</text>
+  <text x="90" y="468" font-family="Noto Sans CJK SC" font-size="18" fill="#6B7A85">忙活半天，就换这一行</text>
+  <text x="90" y="540" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" fill="#6B7A85">食之无味</text>
+  <text x="90" y="580" font-family="Noto Sans CJK SC" font-size="17" fill="#98A4AD">释义是别人写进库里的，接口再把它吐给你</text>
+
+  <rect x="840" y="186" width="700" height="420" rx="14" fill="#FFFFFF" stroke="#2B6777" stroke-width="3"/>
+  <text x="870" y="230" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#2B6777">engine = "dsk"（默认，现场写）</text>
+  <line x1="870" y1="248" x2="1510" y2="248" stroke="#E4E0D7" stroke-width="2"/>
+  <text x="870" y="292" font-family="Noto Sans CJK SC" font-size="18" fill="#4A5A66">Pronunciation  UK /sel/; US /sel/</text>
+  <text x="870" y="330" font-family="Noto Sans CJK SC" font-size="18" fill="#4A5A66">Part of speech  noun (名词)</text>
+  <text x="870" y="368" font-family="Noto Sans CJK SC" font-size="18" fill="#4A5A66">Meanings  细胞 / 牢房 / 电池 / 小组</text>
+  <text x="870" y="406" font-family="Noto Sans CJK SC" font-size="18" fill="#4A5A66">每个义项配英文例句 + 中文翻译</text>
+  <text x="870" y="444" font-family="Noto Sans CJK SC" font-size="18" fill="#4A5A66">Word forms  复数 cells</text>
+  <text x="870" y="482" font-family="Noto Sans CJK SC" font-size="18" fill="#4A5A66">Synonyms / Antonyms  room, chamber...</text>
+  <text x="870" y="540" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" fill="#2B6777">一条能看懂的解释</text>
+  <text x="870" y="580" font-family="Noto Sans CJK SC" font-size="17" fill="#98A4AD">不是从词库查的，是模型当场写的</text>
+
+  <rect x="60" y="646" width="1480" height="150" rx="12" fill="#FFF3E6" stroke="#E07B39" stroke-width="3"/>
+  <text x="90" y="692" font-family="Noto Sans CJK SC" font-size="21" font-weight="700" fill="#B85C1E">词典又何必是一个词典</text>
+  <text x="90" y="734" font-family="Noto Sans CJK SC" font-size="19" fill="#4A5A66">我们要的不是从数据库里爬出来的记录，是一个能看懂的解释</text>
+  <text x="90" y="772" font-family="Noto Sans CJK SC" font-size="18" font-weight="700" fill="#2B6777">大模型本身就是个双语词典编纂者，你让它现场写，它能写得更全</text>
+</svg>

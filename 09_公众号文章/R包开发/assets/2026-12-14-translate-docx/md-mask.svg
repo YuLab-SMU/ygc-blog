@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F7F4EE"/>
+
+  <text x="60" y="78" font-family="Noto Sans CJK SC" font-size="34" font-weight="700" fill="#1F2A33">Markdown 这一家：整块跳过，行内先遮罩</text>
+  <text x="60" y="118" font-family="Noto Sans CJK SC" font-size="21" fill="#6B7A85">.md / .qmd / .rmd 都归 translate_md() 管，只翻正文散文</text>
+  <line x1="60" y1="142" x2="1540" y2="142" stroke="#D8D2C6" stroke-width="2"/>
+
+  <rect x="60" y="186" width="700" height="300" rx="14" fill="#FFFFFF" stroke="#2B6777" stroke-width="3"/>
+  <text x="90" y="230" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#2B6777">整行不翻，直接跳过</text>
+  <line x1="90" y1="248" x2="730" y2="248" stroke="#E4E0D7" stroke-width="2"/>
+  <text x="90" y="292" font-family="monospace" font-size="18" fill="#4A5A66">--- front matter ---</text>
+  <text x="90" y="330" font-family="monospace" font-size="18" fill="#4A5A66">``` code blocks ```</text>
+  <text x="90" y="368" font-family="monospace" font-size="18" fill="#4A5A66">| table rows |</text>
+  <text x="90" y="406" font-family="monospace" font-size="18" fill="#4A5A66">--- 水平线 / 缩进代码</text>
+  <text x="90" y="452" font-family="Noto Sans CJK SC" font-size="18" font-weight="700" fill="#B85C1E">代码块里 library(fanyi) 差点被翻成中文</text>
+
+  <rect x="840" y="186" width="700" height="300" rx="14" fill="#FFFFFF" stroke="#E07B39" stroke-width="3"/>
+  <text x="870" y="230" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#B85C1E">行内混着的，遮罩再还原</text>
+  <line x1="870" y1="248" x2="1510" y2="248" stroke="#E4E0D7" stroke-width="2"/>
+  <text x="870" y="292" font-family="monospace" font-size="18" fill="#4A5A66">`inline code`   $math$</text>
+  <text x="870" y="330" font-family="monospace" font-size="18" fill="#4A5A66">&lt;HTML&gt;   [link](url)</text>
+  <text x="870" y="368" font-family="monospace" font-size="18" fill="#4A5A66">https://...  →  FANYIxxxxTOKEN</text>
+  <text x="870" y="420" font-family="Noto Sans CJK SC" font-size="19" fill="#4A5A66">翻完把占位符塞回原文</text>
+  <text x="870" y="458" font-family="Noto Sans CJK SC" font-size="18" font-weight="700" fill="#2B6777">占位符没活着回来，这行保持原样</text>
+
+  <rect x="60" y="526" width="1480" height="150" rx="12" fill="#FFF3E6" stroke="#E07B39" stroke-width="3"/>
+  <text x="90" y="570" font-family="Noto Sans CJK SC" font-size="21" font-weight="700" fill="#B85C1E">猜你在想：为什么不用一个提示词让模型自己别动格式</text>
+  <text x="90" y="612" font-family="Noto Sans CJK SC" font-size="19" fill="#4A5A66">试过，长文档里模型总会漏。把格式从翻译这件事里摘出去，代码说了算，才稳</text>
+  <text x="90" y="652" font-family="Noto Sans CJK SC" font-size="18" font-weight="700" fill="#2B6777">宁可不翻，也不翻坏</text>
+
+  <text x="60" y="726" font-family="Noto Sans CJK SC" font-size="17" fill="#98A4AD">翻完再数一遍行数，对不上就报错，这是最后一道闸</text>
+</svg>

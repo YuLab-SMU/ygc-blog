@@ -10,19 +10,31 @@
     <link>https://quartz.jzhao.xyz/01_Development/documentation/clusterProfiler/interpret/multi-agent-interpretation</link>
     <guid>https://quartz.jzhao.xyz/01_Development/documentation/clusterProfiler/interpret/multi-agent-interpretation</guid>
     <description><![CDATA[  导读：做完富集分析，面对几十条 KEGG 通路，你是否依然感到迷茫？“细胞周期”和“DNA修复”同时出现意味着什么？核心转录因子是谁？本文将介绍 clusterProfiler 最新引入的“多智能体（Multi-Agent）”解读模式，利用 DeepSeek 等大模型，通过“清洗-侦探-叙事”三步走策略，帮你从枯燥的列表中还原出鲜活的生物学故事。 深夜实验室的“灵魂拷问” 你是否有过这样的经历： 凌晨两点，你终于跑完了 RNA-seq 流程，拿到了差异基因列表。满怀期待地运行了 enrichKEGG，屏幕上跳出了 50 条显著通路： Cell cycle DNA replication Ri... ]]></description>
-    <pubDate>Sun, 13 Dec 2026 06:09:16 GMT</pubDate>
+    <pubDate>Mon, 14 Dec 2026 07:41:23 GMT</pubDate>
   </item><item>
     <title>我刚做了一个叫 edify 的 R 包，想把“教学流程”也写成代码</title>
     <link>https://quartz.jzhao.xyz/01_Development/documentation/edify/edify-intro</link>
     <guid>https://quartz.jzhao.xyz/01_Development/documentation/edify/edify-intro</guid>
     <description><![CDATA[ 最近这段时间，我一直在想一件事：我们已经很习惯把分析流程写成代码了，但教学流程其实还没有被真正写成代码。 数据读取、预处理、建模、可视化、报告生成，这些环节在 R 里都已经很自然。我们会写函数，会写 package，会把一整套分析步骤做成可复用工作流。可一旦到了“教别人学会这件事”，很多时候流程又退回到了文档、聊天、截图、会议演示和临场发挥。老师脑子里明明有一套非常清楚的教学路径：先看什么，再做什么，哪里容易错，错了该怎么提醒，什么时候给 hint，什么时候应该让学生自己再想一轮；但这套东西，过去通常没有一个很好的承载形式。 我最近刚做了一个新的 R 包，叫 edify。它想做的事情，说大不大... ]]></description>
-    <pubDate>Sun, 13 Dec 2026 06:09:16 GMT</pubDate>
+    <pubDate>Mon, 14 Dec 2026 07:41:23 GMT</pubDate>
   </item><item>
     <title>Guangchuang Yu&#039;s Blog</title>
     <link>https://quartz.jzhao.xyz/</link>
     <guid>https://quartz.jzhao.xyz/</guid>
     <description><![CDATA[ 欢迎来到余光创的博客，主要记录本人在科研工作中的一些经验与思考、科研进展和学习笔记。 课题组主页 主页：yulab-smu.top/ GitHub：github.com/YuLab-SMU 课题组公众号 欢迎关注课题组 公众号：YuLabSMU。. ]]></description>
-    <pubDate>Sun, 13 Dec 2026 06:09:16 GMT</pubDate>
+    <pubDate>Mon, 14 Dec 2026 07:41:23 GMT</pubDate>
+  </item><item>
+    <title>翻译文件，格式还在</title>
+    <link>https://quartz.jzhao.xyz/09_%E5%85%AC%E4%BC%97%E5%8F%B7%E6%96%87%E7%AB%A0/R%E5%8C%85%E5%BC%80%E5%8F%91/2026-12-14-%E7%BF%BB%E8%AF%91%E6%96%87%E4%BB%B6%EF%BC%8C%E6%A0%BC%E5%BC%8F%E8%BF%98%E5%9C%A8</link>
+    <guid>https://quartz.jzhao.xyz/09_%E5%85%AC%E4%BC%97%E5%8F%B7%E6%96%87%E7%AB%A0/R%E5%8C%85%E5%BC%80%E5%8F%91/2026-12-14-%E7%BF%BB%E8%AF%91%E6%96%87%E4%BB%B6%EF%BC%8C%E6%A0%BC%E5%BC%8F%E8%BF%98%E5%9C%A8</guid>
+    <description><![CDATA[  [!一句话版本：翻译整份文件还能保住格式，靠的是只动文字节点，别的地方一律不碰。] 有人发我一份 Word 文档，说帮我翻成英文。我打开一看，标题、表格、加粗、脚注，一样不少。 这种文件，翻译本身不难，难的是翻完之后它还得长成原来的样子。把文字复制出来，丢进翻译网站，翻完再贴回去，格式基本就废了，表格散成一坨，加粗没了，标题变正文。 所以真正要解决的问题，是怎么在翻译的时候，把格式留在原地。 先跑一遍看看 讲原理之前，先看它真跑起来是什么样。我找了三份小文件，docx、pptx、qmd 各一份，都用 DeepSeek 翻成中文，一个函数一行。 library(fanyi) set_trans... ]]></description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>词典何必是词典</title>
+    <link>https://quartz.jzhao.xyz/09_%E5%85%AC%E4%BC%97%E5%8F%B7%E6%96%87%E7%AB%A0/R%E5%8C%85%E5%BC%80%E5%8F%91/2026-12-14-%E8%AF%8D%E5%85%B8%E4%BD%95%E5%BF%85%E6%98%AF%E8%AF%8D%E5%85%B8</link>
+    <guid>https://quartz.jzhao.xyz/09_%E5%85%AC%E4%BC%97%E5%8F%B7%E6%96%87%E7%AB%A0/R%E5%8C%85%E5%BC%80%E5%8F%91/2026-12-14-%E8%AF%8D%E5%85%B8%E4%BD%95%E5%BF%85%E6%98%AF%E8%AF%8D%E5%85%B8</guid>
+    <description><![CDATA[  [!一句话版本：有道那条 API 路子查词只给一句翻译加一个链接。ydict 改成让大模型现场写词条，才真正做到了要交 30 万才能有的效果。] 《fanyi支持有道智云，每年立省30万！》这篇文章，我还记得，youdao把它的词典给封死了，然后一年要价30万，还不如去抢。当年我是用了有道的翻译接口，翻译一下，然后加一个网页链接指向词典。属于变相能凑和着用，但实在是太寒酸，食之无味。 后来我把 fanyi 的底层换成了 LLM，依赖 aisdk 来实现，默认的翻译引擎改成了 deepseek。有一天我想起 ydict()：翻译既然能交给大模型，查词为什么还得去别人的库里翻？ 一边是一句翻译加... ]]></description>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
   </item><item>
     <title>听说小猪佩奇只能用 Python 画？</title>
     <link>https://quartz.jzhao.xyz/09_%E5%85%AC%E4%BC%97%E5%8F%B7%E6%96%87%E7%AB%A0/R%E5%8C%85%E5%BC%80%E5%8F%91/2026-12-10-%E5%90%AC%E8%AF%B4%E5%B0%8F%E7%8C%AA%E4%BD%A9%E5%A5%87%E5%8F%AA%E8%83%BD%E7%94%A8Python%E7%94%BB</link>
@@ -52,18 +64,6 @@
     <link>https://quartz.jzhao.xyz/03_Manuscript/NEWS/_%E5%8E%BBAI%E5%91%B3%E6%8A%A5%E5%91%8A/draft-v4-humanizer2</link>
     <guid>https://quartz.jzhao.xyz/03_Manuscript/NEWS/_%E5%8E%BBAI%E5%91%B3%E6%8A%A5%E5%91%8A/draft-v4-humanizer2</guid>
     <description><![CDATA[ 一张 herb-compound-target 表，一张疾病靶点表，取个交集，画个 Venn，然后挑几个基因开始写故事。中药网络药理学的流程，多半停在这一步。 交集里躺着几十上百个靶点，凭什么说哪几个重要？靠感觉，或者靠谁的名字顺眼。 TCMDATA 补的是靶点排序这一步。它把散在各处的活收进一个 R 包，从数据整理一路排到候选靶点，顺带让 AI 帮忙读结果。 我把摘要和文档站对着看了一遍。数据这层先做了一件不太起眼的事：把多个公开来源的 herb-compound-target 关联合到一起，清洗完再统一 gene symbol，剩下 1,808 味药材、2,068 个有靶点关联的化合物、1... ]]></description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-  </item><item>
-    <title>TCMDATA：中药网络药理学那点事</title>
-    <link>https://quartz.jzhao.xyz/03_Manuscript/NEWS/_%E5%8E%BBAI%E5%91%B3%E6%8A%A5%E5%91%8A/draft-v5-lieflat2</link>
-    <guid>https://quartz.jzhao.xyz/03_Manuscript/NEWS/_%E5%8E%BBAI%E5%91%B3%E6%8A%A5%E5%91%8A/draft-v5-lieflat2</guid>
-    <description><![CDATA[ 一张 herb-compound-target 表，一张疾病靶点表，取个交集，画个 Venn，然后挑几个基因开始写故事。中药网络药理学的流程，多半停在这一步。 交集里躺着几十上百个靶点，凭什么说哪几个重要？靠感觉，或者靠谁的名字顺眼。 TCMDATA 补的是靶点排序这一步。它把散在各处的活收进一个 R 包，从数据整理一路排到候选靶点，顺带让 AI 帮忙读结果。 我把摘要和文档站对着看了一遍。数据这层先做了一件不太起眼的事：把多个公开来源的 herb-compound-target 关联合到一起，清洗完再统一 gene symbol，剩下 1,808 味药材、2,068 个有靶点关联的化合物、1... ]]></description>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-  </item><item>
-    <title>TCMDATA：中药网络药理学那点事</title>
-    <link>https://quartz.jzhao.xyz/03_Manuscript/NEWS/%E6%96%87%E7%AB%A0%E5%8F%91%E8%A1%A8%EF%BC%9ATCMDATA%EF%BC%8C%E4%B8%AD%E8%8D%AF%E7%BD%91%E7%BB%9C%E8%8D%AF%E7%90%86%E5%AD%A6%E9%82%A3%E7%82%B9%E4%BA%8B</link>
-    <guid>https://quartz.jzhao.xyz/03_Manuscript/NEWS/%E6%96%87%E7%AB%A0%E5%8F%91%E8%A1%A8%EF%BC%9ATCMDATA%EF%BC%8C%E4%B8%AD%E8%8D%AF%E7%BD%91%E7%BB%9C%E8%8D%AF%E7%90%86%E5%AD%A6%E9%82%A3%E7%82%B9%E4%BA%8B</guid>
-    <description><![CDATA[ 这是一篇本科生一作的文章，之前也指导过本科生一作文章的，包括： 文章发表：肿瘤免疫治疗的老虎包 文章发表：你需要的【翻译】包 优秀的本科生，还是能做点事情的。也不是没有槽点，就是大多数优秀的本科生，都沉不下心，就是杨绛说的“想的太多”。少数能沉下心来的，最终都发了SCI论文。 一张 herb-compound-target 表，一张疾病靶点表，取个交集，画个 Venn，然后挑几个基因开始写故事。中药网络药理学的流程，多半停在这一步。 交集里躺着几十上百个靶点，凭什么说哪几个重要？靠感觉，或者靠谁的名字顺眼。 TCMDATA 补的是靶点排序这一步。它把散在各处的活收进一个 R 包，从数据整理一路... ]]></description>
     <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
   </item>
     </channel>
