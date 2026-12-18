@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#FAFAF7"/>
+  <rect x="0" y="0" width="1600" height="10" fill="#C0502F"/>
+
+  <text x="72" y="72" font-family="monospace" font-size="19" fill="#77746E">MAGPIE / TRAE-GLOBAL / LAST 5 DAYS</text>
+  <text x="72" y="124" font-family="Noto Sans CJK SC" font-size="38" font-weight="700" fill="#1C1B19">五天的账，我拉出来看了一遍</text>
+  <line x1="72" y1="152" x2="1528" y2="152" stroke="#DDD9D0" stroke-width="2"/>
+
+  <!-- 左：用量 -->
+  <text x="72" y="204" font-family="monospace" font-size="17" fill="#77746E">USAGE</text>
+  <text x="72" y="270" font-family="monospace" font-size="44" font-weight="700" fill="#1C1B19">48.25 M</text>
+  <text x="72" y="306" font-family="Noto Sans CJK SC" font-size="19" fill="#77746E">token　/　267 次调用</text>
+
+  <line x1="72" y1="336" x2="740" y2="336" stroke="#DDD9D0" stroke-width="1"/>
+  <text x="72" y="386" font-family="Noto Sans CJK SC" font-size="21" fill="#6B6862">输入</text>
+  <text x="230" y="386" font-family="monospace" font-size="23" fill="#1C1B19">48.10 M</text>
+  <text x="72" y="436" font-family="Noto Sans CJK SC" font-size="21" fill="#6B6862">输出</text>
+  <text x="230" y="436" font-family="monospace" font-size="23" fill="#1C1B19">0.15 M</text>
+  <text x="72" y="486" font-family="Noto Sans CJK SC" font-size="21" fill="#6B6862">输入输出比</text>
+  <text x="230" y="486" font-family="monospace" font-size="23" font-weight="700" fill="#C0502F">326 : 1</text>
+
+  <line x1="72" y1="526" x2="740" y2="526" stroke="#DDD9D0" stroke-width="1"/>
+  <text x="72" y="572" font-family="monospace" font-size="21" fill="#C0502F">cache read / write</text>
+  <text x="430" y="572" font-family="monospace" font-size="23" font-weight="700" fill="#C0502F">0 / 0</text>
+  <text x="72" y="610" font-family="Noto Sans CJK SC" font-size="18" fill="#77746E">一点缓存都没走</text>
+
+  <!-- 分隔 -->
+  <line x1="800" y1="196" x2="800" y2="720" stroke="#DDD9D0" stroke-width="2"/>
+
+  <!-- 右：扣费 -->
+  <text x="880" y="204" font-family="monospace" font-size="17" fill="#77746E">BILLED</text>
+  <text x="880" y="270" font-family="monospace" font-size="44" font-weight="700" fill="#C0502F">$24.67</text>
+  <text x="880" y="306" font-family="Noto Sans CJK SC" font-size="19" fill="#77746E">额度 90.00 → 65.33</text>
+
+  <line x1="880" y1="336" x2="1528" y2="336" stroke="#DDD9D0" stroke-width="1"/>
+  <text x="880" y="386" font-family="Noto Sans CJK SC" font-size="21" fill="#6B6862">混合单价</text>
+  <text x="1080" y="386" font-family="monospace" font-size="23" font-weight="700" fill="#C0502F">$0.511 / M</text>
+
+  <line x1="880" y1="526" x2="1528" y2="526" stroke="#DDD9D0" stroke-width="1"/>
+  <text x="880" y="572" font-family="Noto Sans CJK SC" font-size="21" fill="#6B6862">同样的 token 量</text>
+  <text x="880" y="610" font-family="Noto Sans CJK SC" font-size="21" fill="#6B6862">deepseek flash 错峰只要</text>
+  <text x="880" y="676" font-family="monospace" font-size="38" font-weight="700" fill="#2E7D5B">$7.30</text>
+
+  <!-- 底部结论 -->
+  <line x1="72" y1="772" x2="1528" y2="772" stroke="#1C1B19" stroke-width="2"/>
+  <text x="72" y="824" font-family="Noto Sans CJK SC" font-size="24" font-weight="700" fill="#1C1B19">不是模型太贵，是它压根没让你省钱。</text>
+</svg>

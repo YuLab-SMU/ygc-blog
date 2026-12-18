@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#FAFAF7"/>
+  <rect x="0" y="0" width="1600" height="10" fill="#C0502F"/>
+
+  <text x="72" y="72" font-family="monospace" font-size="19" fill="#77746E">TRAE / PRO+ / LEGACY PLAN</text>
+  <text x="72" y="124" font-family="Noto Sans CJK SC" font-size="38" font-weight="700" fill="#1C1B19">每个月 30 刀，能用的只有两个模型</text>
+  <line x1="72" y1="152" x2="1528" y2="152" stroke="#DDD9D0" stroke-width="2"/>
+
+  <text x="72" y="196" font-family="monospace" font-size="17" fill="#77746E">MODEL</text>
+  <text x="1330" y="196" font-family="monospace" font-size="17" fill="#77746E">STATUS</text>
+  <line x1="72" y1="210" x2="1528" y2="210" stroke="#1C1B19" stroke-width="2"/>
+
+  <!-- 加锁的行 -->
+  <g font-family="monospace" font-size="27" fill="#5A5751">
+    <text x="72" y="262">GPT-6.2-Sol</text>
+    <text x="72" y="320">GPT-6.2-Terra</text>
+    <text x="72" y="378">GPT-5.6-Sol</text>
+    <text x="72" y="436">GPT-5.6-Terra</text>
+    <text x="72" y="494">GPT-5.6-Luna</text>
+    <text x="72" y="552">GPT-5.5</text>
+    <text x="72" y="610">GLM-5.2</text>
+    <text x="72" y="668">DeepSeek-V4</text>
+    <text x="72" y="726">Kimi-K3 / K2.7-Code</text>
+  </g>
+  <g font-family="monospace" font-size="19" fill="#C0502F">
+    <text x="1372" y="262">[LOCK]</text>
+    <text x="1372" y="320">[LOCK]</text>
+    <text x="1372" y="378">[LOCK]</text>
+    <text x="1372" y="436">[LOCK]</text>
+    <text x="1372" y="494">[LOCK]</text>
+    <text x="1372" y="552">[LOCK]</text>
+    <text x="1372" y="610">[LOCK]</text>
+    <text x="1372" y="668">[LOCK]</text>
+    <text x="1372" y="726">[LOCK]</text>
+  </g>
+  <g stroke="#E6E2D9" stroke-width="1">
+    <line x1="72" y1="278" x2="1528" y2="278"/>
+    <line x1="72" y1="336" x2="1528" y2="336"/>
+    <line x1="72" y1="394" x2="1528" y2="394"/>
+    <line x1="72" y1="452" x2="1528" y2="452"/>
+    <line x1="72" y1="510" x2="1528" y2="510"/>
+    <line x1="72" y1="568" x2="1528" y2="568"/>
+    <line x1="72" y1="626" x2="1528" y2="626"/>
+    <line x1="72" y1="684" x2="1528" y2="684"/>
+  </g>
+
+  <!-- 高亮可用行 -->
+  <rect x="60" y="746" width="1468" height="94" fill="#E7F0E9"/>
+  <rect x="60" y="746" width="6" height="94" fill="#2E7D5B"/>
+  <text x="72" y="786" font-family="monospace" font-size="27" font-weight="700" fill="#2E7D5B">GPT-5.4</text>
+  <text x="700" y="786" font-family="monospace" font-size="27" font-weight="700" fill="#2E7D5B">GPT-5.2</text>
+  <text x="1352" y="786" font-family="monospace" font-size="18" font-weight="700" fill="#2E7D5B">[ OK ]</text>
+  <text x="72" y="822" font-family="Noto Sans CJK SC" font-size="17" fill="#4A6E5B">这两个是「原有模型」，老订阅能用</text>
+
+  <!-- 底部反讽 -->
+  <line x1="72" y1="864" x2="1528" y2="864" stroke="#DDD9D0" stroke-width="2"/>
+  <text x="72" y="892" font-family="Noto Sans CJK SC" font-size="18" fill="#C0502F">想退订？请先升级到 60 刀的新套餐（买新退旧）。</text>
+</svg>
