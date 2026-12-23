@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#ffffff"/>
+  <text x="88" y="118" font-family="Noto Sans CJK SC" font-size="44" font-weight="700" letter-spacing="-0.6" fill="#16202c">药物毒性预测：这一章的地图</text>
+  <text x="88" y="170" font-family="Noto Sans CJK SC" font-size="24" fill="#667085">从概念、数据到模型、工具，最底层是毒理基因组学</text>
+  <line x1="88" y1="208" x2="1512" y2="208" stroke="#e4e8ee" stroke-width="1"/>
+
+  <!-- card 1 -->
+  <rect x="88" y="250" width="320" height="500" rx="12" fill="#ffffff" stroke="#e4e8ee"/>
+  <rect x="104" y="272" width="4" height="440" rx="1.5" fill="#2f6db5"/>
+  <text x="136" y="318" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" fill="#2f6db5">① 概念</text>
+  <text x="136" y="366" font-family="Noto Sans CJK SC" font-size="26" font-weight="650" fill="#16202c">毒性的边界</text>
+  <line x1="136" y1="392" x2="376" y2="392" stroke="#e4e8ee"/>
+  <text x="136" y="442" font-family="Noto Sans CJK SC" font-size="21" fill="#1f2937">急性 / 亚急性 / 慢性</text>
+  <text x="136" y="484" font-family="Noto Sans CJK SC" font-size="21" fill="#1f2937">肝、心、肾、神经、血液</text>
+  <text x="136" y="526" font-family="Noto Sans CJK SC" font-size="21" fill="#1f2937">ADMET 与 AOP</text>
+  <line x1="136" y1="566" x2="376" y2="566" stroke="#e4e8ee"/>
+  <text x="136" y="610" font-family="Noto Sans CJK SC" font-size="19" fill="#667085">先问终点是什么，</text>
+  <text x="136" y="640" font-family="Noto Sans CJK SC" font-size="19" fill="#667085">再问暴露条件</text>
+
+  <!-- arrow 1 -->
+  <line x1="418" y1="500" x2="446" y2="500" stroke="#b58b3a" stroke-width="2"/>
+  <polyline points="440,492 450,500 440,508" fill="none" stroke="#b58b3a" stroke-width="2"/>
+
+  <!-- card 2 -->
+  <rect x="456" y="250" width="320" height="500" rx="12" fill="#ffffff" stroke="#e4e8ee"/>
+  <rect x="472" y="272" width="4" height="440" rx="1.5" fill="#2f6db5"/>
+  <text x="504" y="318" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" fill="#2f6db5">② 数据</text>
+  <text x="504" y="366" font-family="Noto Sans CJK SC" font-size="26" font-weight="650" fill="#16202c">标签在哪里</text>
+  <line x1="504" y1="392" x2="744" y2="392" stroke="#e4e8ee"/>
+  <text x="504" y="442" font-family="Noto Sans CJK SC" font-size="21" fill="#1f2937">Tox21 · ToxCast</text>
+  <text x="504" y="484" font-family="Noto Sans CJK SC" font-size="21" fill="#1f2937">TOXRIC · toxCSM</text>
+  <text x="504" y="526" font-family="Noto Sans CJK SC" font-size="21" fill="#1f2937">ToxicoDB · SIDER</text>
+  <line x1="504" y1="566" x2="744" y2="566" stroke="#e4e8ee"/>
+  <text x="504" y="610" font-family="Noto Sans CJK SC" font-size="19" fill="#667085">113,372 个化合物</text>
+  <text x="504" y="640" font-family="Noto Sans CJK SC" font-size="19" fill="#667085">1,474 个毒性终点</text>
+
+  <!-- arrow 2 -->
+  <line x1="786" y1="500" x2="814" y2="500" stroke="#b58b3a" stroke-width="2"/>
+  <polyline points="808,492 818,500 808,508" fill="none" stroke="#b58b3a" stroke-width="2"/>
+
+  <!-- card 3 -->
+  <rect x="824" y="250" width="320" height="500" rx="12" fill="#ffffff" stroke="#e4e8ee"/>
+  <rect x="840" y="272" width="4" height="440" rx="1.5" fill="#2f6db5"/>
+  <text x="872" y="318" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" fill="#2f6db5">③ 模型</text>
+  <text x="872" y="366" font-family="Noto Sans CJK SC" font-size="26" font-weight="650" fill="#16202c">从结构到图网络</text>
+  <line x1="872" y1="392" x2="1112" y2="392" stroke="#e4e8ee"/>
+  <text x="872" y="442" font-family="Noto Sans CJK SC" font-size="21" fill="#1f2937">QSAR → GNN → 多任务</text>
+  <text x="872" y="484" font-family="Noto Sans CJK SC" font-size="21" fill="#1f2937">ToxACoL · MTIEC-RF</text>
+  <text x="872" y="526" font-family="Noto Sans CJK SC" font-size="19" fill="#1f2937">DSGAT · SimVec · OrganADR</text>
+  <line x1="872" y1="566" x2="1112" y2="566" stroke="#e4e8ee"/>
+  <text x="872" y="610" font-family="Noto Sans CJK SC" font-size="19" fill="#667085">小样本学习是主线，</text>
+  <text x="872" y="640" font-family="Noto Sans CJK SC" font-size="19" fill="#667085">主动学习、迁移、多模态</text>
+
+  <!-- arrow 3 -->
+  <line x1="1154" y1="500" x2="1182" y2="500" stroke="#b58b3a" stroke-width="2"/>
+  <polyline points="1176,492 1186,500 1176,508" fill="none" stroke="#b58b3a" stroke-width="2"/>
+
+  <!-- card 4 -->
+  <rect x="1192" y="250" width="320" height="500" rx="12" fill="#ffffff" stroke="#e4e8ee"/>
+  <rect x="1208" y="272" width="4" height="440" rx="1.5" fill="#2f6db5"/>
+  <text x="1240" y="318" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" fill="#2f6db5">④ 落地</text>
+  <text x="1240" y="366" font-family="Noto Sans CJK SC" font-size="26" font-weight="650" fill="#16202c">工具与毒理组学</text>
+  <line x1="1240" y1="392" x2="1480" y2="392" stroke="#e4e8ee"/>
+  <text x="1240" y="442" font-family="Noto Sans CJK SC" font-size="21" fill="#1f2937">ADMET-AI · ADMETlab</text>
+  <text x="1240" y="484" font-family="Noto Sans CJK SC" font-size="21" fill="#1f2937">ProTox 3.0 · IntSide</text>
+  <text x="1240" y="526" font-family="Noto Sans CJK SC" font-size="21" fill="#1f2937">Tox-GAN · 标志基因</text>
+  <line x1="1240" y1="566" x2="1480" y2="566" stroke="#e4e8ee"/>
+  <text x="1240" y="610" font-family="Noto Sans CJK SC" font-size="19" fill="#667085">预测的是优先级，</text>
+  <text x="1240" y="640" font-family="Noto Sans CJK SC" font-size="19" fill="#667085">不是判决书</text>
+
+  <line x1="88" y1="792" x2="1512" y2="792" stroke="#e4e8ee"/>
+  <text x="88" y="836" font-family="Noto Sans CJK SC" font-size="23" fill="#1f2937">数据要干净，模型要合适，结果要说得清。</text>
+  <text x="88" y="872" font-family="Noto Sans CJK SC" font-size="19" fill="#667085">YuLab · AI for Drug Toxicity and Side Effects Prediction</text>
+</svg>
