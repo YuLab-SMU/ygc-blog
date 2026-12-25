@@ -23,9 +23,9 @@ jobs:
       - name: Checkout Private Content Repo
         uses: actions/checkout@v7
         with:
-          repository: GuangchuangYu/YuNotebooks
+          repository: GuangchuangYu/YGC-Notebooks
           token: ${{ secrets.PRIVATE_REPO_TOKEN }} # 需要你在 Secrets 中配置 PRIVATE_REPO_TOKEN
-          path: YuNotebooks # 将私有内容 checkout 到 'YuNotebooks' 目录
+          path: YGC-Notebooks # 将私有内容 checkout 到 'YGC-Notebooks' 目录
           fetch-depth: 1
 
       - name: Setup Node.js
@@ -37,21 +37,11 @@ jobs:
         working-directory: blog
         run: npm ci
 
-      - name: Prepare Public Content
-        working-directory: blog
-        run: |
-          rm -rf ../public-content
-          mkdir -p ../public-content
-          cp -a ../YuNotebooks/. ../public-content/
-          rm -rf ../public-content/00_biobabble
-          rm -rf ../public-content/03_Manuscript/manuscript-draft
-          rm -rf ../public-content/Tools
-
       - name: Build Quartz
         working-directory: blog
         # 直接构建到 docs 目录 (在 Runner 中)
-        # 使用预过滤后的内容目录
-        run: npx quartz build -d ../public-content -o docs
+        # 内容源：YGC-Notebooks 仓库的 blogs/ 目录
+        run: npx quartz build -d ../YGC-Notebooks/blogs -o docs
 
       - name: Run Cleanup Script
         working-directory: blog
@@ -73,4 +63,4 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./blog/docs
           publish_branch: gh-pages
-          commit_message: "Deploy: update blog content from YuNotebooks"
+          commit_message: "Deploy: update blog content from YGC-Notebooks/blogs"
