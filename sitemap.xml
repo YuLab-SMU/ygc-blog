@@ -1,6 +1,108 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/ChIPseeker/Bug-of-R-package-ChIPpeakAnno</loc>
+    <lastmod>2014-01-14T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/ChIPseeker/ChIPseeker-for-ChIP-peak-annotation</loc>
+    <lastmod>2014-04-13T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/ChIPseeker/ChIPseq-data-mining-with-ChIPseeker</loc>
+    <lastmod>2015-10-01T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/ChIPseeker/covplot-supports-GRangesList</loc>
+    <lastmod>2016-02-29T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/ChIPseeker/multiple-annotation-in-ChIPseeker</loc>
+    <lastmod>2014-10-01T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/ChIPseeker/parsing-BED-coordinates</loc>
+    <lastmod>2015-08-07T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/ChIPseeker/upsetplot-in-ChIPseeker</loc>
+    <lastmod>2015-07-28T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/ChIPseeker/visualization-methods-in-ChIPseeker</loc>
+    <lastmod>2014-04-30T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/biology/A-new-method-for-measuring-functional-similarity-of-microRNAs</loc>
+    <lastmod>2010-09-15T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/biology/Functional-similarity-analysis-of-human-virus-encoded-miRNAs</loc>
+    <lastmod>2011-05-19T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/biology/Hub%E5%88%86%E5%AD%90%E7%9A%84%E8%87%B4%E5%91%BD%E6%80%A7</loc>
+    <lastmod>2011-12-23T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/biology/The-easiest-way-to-get-UTR-sequence</loc>
+    <lastmod>2011-03-02T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/biology/a-simple-gene-finder</loc>
+    <lastmod>2011-07-10T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/biology/%E5%81%9A%E4%B8%BA%E5%93%A8%E5%85%B5%E7%9A%84%E7%BA%BF%E7%B2%92%E4%BD%93</loc>
+    <lastmod>2013-01-09T00:00:00.000Z</lastmod>
+  </url><url>
     <loc>https://quartz.jzhao.xyz/bioinformatics/biology/%E5%85%B3%E4%BA%8E%E5%A4%9A%E5%BA%8F%E5%88%97%E6%AF%94%E5%AF%B9%E5%8F%AF%E8%A7%86%E5%8C%96%EF%BC%8C%E6%88%91%E4%BB%AC%E5%81%9A%E4%BA%86%E4%B8%80%E4%B8%AA%E5%8C%85</loc>
     <lastmod>2020-03-23T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/biology/%E6%80%A7%E6%9F%93%E8%89%B2%E4%BD%93</loc>
+    <lastmod>2009-07-31T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/biology/%E6%98%A0%E5%B0%84codelink%E8%8A%AF%E7%89%87ID</loc>
+    <lastmod>2008-09-23T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/biology/%E7%94%9F%E7%89%A9%E7%A0%94%E7%A9%B6=%E7%9B%B2%E4%BA%BA%E6%91%B8%E8%B1%A1%EF%BC%9F</loc>
+    <lastmod>2008-10-17T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/biology/%E7%B3%BB%E7%BB%9F%E7%94%9F%E7%89%A9%E5%AD%A6%E7%9A%84%E6%B5%AA%E6%BD%AE</loc>
+    <lastmod>2009-11-04T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/proteomics/CNCP-2010</loc>
+    <lastmod>2010-11-19T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/proteomics/Phosphoproteome-profile-of-human-lung-cancer-cell-line-A549</loc>
+    <lastmod>2010-11-23T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/proteomics/mzDelta-plot</loc>
+    <lastmod>2011-06-15T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/proteomics/yeast-proteome-digested-by-trpsin</loc>
+    <lastmod>2010-12-27T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/proteomics/%E7%A8%B3%E5%AE%9A%E5%90%8C%E4%BD%8D%E7%B4%A0%E6%A0%87%E8%AE%B0%E6%8A%80%E6%9C%AF</loc>
+    <lastmod>2010-04-21T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/proteomics/%E7%AC%AC%E4%B8%89%E5%B1%8A%E7%94%9F%E7%89%A9%E8%B4%A8%E8%B0%B1%E4%BC%9A%E8%AE%AE</loc>
+    <lastmod>2010-06-08T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/statistics/Estimate-Probability-and-Quantile</loc>
+    <lastmod>2011-01-25T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/statistics/R%E4%B8%AD%E6%A6%82%E7%8E%87%E5%88%86%E5%B8%83%E7%9A%84%E5%87%A0%E4%B8%AA%E5%87%BD%E6%95%B0</loc>
+    <lastmod>2010-09-18T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/statistics/permutation-test</loc>
+    <lastmod>2012-10-26T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/statistics/wilcoxon%E6%A3%80%E9%AA%8C</loc>
+    <lastmod>2009-11-05T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/statistics/%E4%B8%A4%E6%A0%B7%E6%9C%AC%E7%9A%84t%E6%A3%80%E9%AA%8C</loc>
+    <lastmod>2009-11-05T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/statistics/%E5%8D%95%E6%A0%B7%E6%9C%ACt%E6%A3%80%E9%AA%8C</loc>
+    <lastmod>2009-11-01T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/statistics/%E6%96%B9%E5%B7%AE%E6%A3%80%E9%AA%8C</loc>
+    <lastmod>2009-11-06T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/bioinformatics/statistics/%E6%A0%B7%E6%9C%AC%E6%96%B9%E5%B7%AE%E4%BC%B0%E8%AE%A1%E6%80%BB%E4%BD%93%E6%96%B9%E5%B7%AE</loc>
+    <lastmod>2011-01-04T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/enrichment/go/Listing-gene-IDs-from-hyperGTest</loc>
+    <lastmod>2010-10-19T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/enrichment/go/The-avalanche-of-publications-mentioning-GO</loc>
+    <lastmod>2010-12-01T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://quartz.jzhao.xyz/enrichment/go/goall-barplot</loc>
     <lastmod>2026-02-04T00:00:00.000Z</lastmod>
@@ -15,7 +117,7 @@
     <lastmod>2026-01-20T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://quartz.jzhao.xyz/enrichment/interpret/multi-agent-interpretation</loc>
-    <lastmod>2026-12-26T06:17:59.000Z</lastmod>
+    <lastmod>2026-12-26T09:35:37.000Z</lastmod>
   </url><url>
     <loc>https://quartz.jzhao.xyz/enrichment/interpret/reference-guided-interpretation</loc>
     <lastmod>2026-01-20T00:00:00.000Z</lastmod>
@@ -23,11 +125,17 @@
     <loc>https://quartz.jzhao.xyz/enrichment/interpret/%E8%AE%A9AI%E6%9D%A5%E8%A7%A3%E8%AF%BB%E5%AF%8C%E9%9B%86%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C</loc>
     <lastmod>2026-01-13T00:00:00.000Z</lastmod>
   </url><url>
+    <loc>https://quartz.jzhao.xyz/enrichment/kegg/KEGG-enrichment-analysis-with-latest-online-data-using-clusterProfiler</loc>
+    <lastmod>2015-02-01T00:00:00.000Z</lastmod>
+  </url><url>
     <loc>https://quartz.jzhao.xyz/enrichment/kegg/KEGG%E7%9A%84%E5%88%86%E7%B1%BB%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0</loc>
     <lastmod>2025-11-20T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://quartz.jzhao.xyz/enrichment/misc/Comparison_of_clusterProfiler_and_GSEA-P</loc>
     <lastmod>2017-06-08T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/enrichment/misc/GOSemSim-an-R-package-for-measuring-semantic-similarity-among-GO-terms-and-gene-products</loc>
+    <lastmod>2010-05-28T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://quartz.jzhao.xyz/enrichment/misc/cnetplot%E5%8F%AA%E6%A0%87%E6%B3%A8%E9%83%A8%E5%88%86%E8%8A%82%E7%82%B9%E7%9A%84label</loc>
     <lastmod>2019-12-09T00:00:00.000Z</lastmod>
@@ -47,6 +155,9 @@
     <loc>https://quartz.jzhao.xyz/enrichment/misc/enrichplot_%E8%AE%A9%E4%BD%A0%E4%BB%AC%E5%AF%B9clusterProfiler%E7%B3%BB%E5%88%97%E5%8C%85%E6%97%A0%E6%B3%95%E8%87%AA%E6%8B%94</loc>
     <lastmod>2018-03-09T00:00:00.000Z</lastmod>
   </url><url>
+    <loc>https://quartz.jzhao.xyz/enrichment/misc/functional-enrichment-for-GTEx-paper</loc>
+    <lastmod>2015-08-13T00:00:00.000Z</lastmod>
+  </url><url>
     <loc>https://quartz.jzhao.xyz/enrichment/misc/goall-barplot</loc>
     <lastmod>2026-02-01T00:00:00.000Z</lastmod>
   </url><url>
@@ -64,6 +175,9 @@
   </url><url>
     <loc>https://quartz.jzhao.xyz/enrichment/misc/ppi_network_analysis</loc>
     <lastmod>2026-01-21T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/enrichment/misc/proper-use-of-GOSemSim</loc>
+    <lastmod>2014-11-23T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://quartz.jzhao.xyz/enrichment/misc/p%E5%80%BC%E7%9A%84%E5%88%86%E5%B8%83%E4%BD%A0%E8%80%83%E8%99%91%E8%BF%87%E6%B2%A1%E6%9C%89%EF%BC%9F</loc>
     <lastmod>2025-09-18T00:00:00.000Z</lastmod>
@@ -92,6 +206,9 @@
     <loc>https://quartz.jzhao.xyz/enrichment/misc/%E6%90%9E%E5%A4%A7%E4%BD%A0%E7%9A%84%E7%82%B9%EF%BC%8C%E8%AE%A9%E6%88%91%E4%BB%AC%E7%94%BB%E7%9C%9F%E6%AD%A3%E7%9A%84%E6%B0%94%E6%B3%A1%E5%9B%BE</loc>
     <lastmod>2017-07-26T00:00:00.000Z</lastmod>
   </url><url>
+    <loc>https://quartz.jzhao.xyz/enrichment/misc/%E7%94%A8bootstrap%E5%81%9A%E5%AF%8C%E9%9B%86%E6%80%A7%E5%88%86%E6%9E%90</loc>
+    <lastmod>2012-04-29T00:00:00.000Z</lastmod>
+  </url><url>
     <loc>https://quartz.jzhao.xyz/enrichment/misc/%E7%94%A8dplyr%E5%8A%A8%E8%AF%8D%E6%93%8D%E4%BD%9C%E5%AF%8C%E9%9B%86%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C</loc>
     <lastmod>2020-07-22T00:00:00.000Z</lastmod>
   </url><url>
@@ -99,10 +216,43 @@
     <lastmod>2019-09-19T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://quartz.jzhao.xyz/</loc>
-    <lastmod>2026-12-26T06:17:59.000Z</lastmod>
+    <lastmod>2026-12-26T09:35:37.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/package-news/Bioc-3.5-NEWS-of-my-BioC-packages</loc>
+    <lastmod>2017-05-19T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/package-news/Bioc-31-NEWS-of-my-BioC-packages</loc>
+    <lastmod>2015-04-20T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/package-news/Bioc-32-NEWS-of-my-BioC-packages</loc>
+    <lastmod>2015-10-15T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/package-news/Bioc-33-NEWS-of-my-BioC-packages</loc>
+    <lastmod>2016-05-05T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/package-news/Bioc-34-NEWS-of-my-BioC-packages</loc>
+    <lastmod>2016-10-19T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://quartz.jzhao.xyz/package-news/DOSE%E5%8C%85%E5%BC%95%E7%94%A8%E8%BF%87%E7%99%BE</loc>
     <lastmod>2018-11-26T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/package-news/Evolution-of-my-BioC-packages</loc>
+    <lastmod>2016-07-13T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/package-news/News-of-ggtree</loc>
+    <lastmod>2015-12-30T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/package-news/R-package-DOSE-released</loc>
+    <lastmod>2011-06-13T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/package-news/clusterProfiler-in-Bioconductor-2.8</loc>
+    <lastmod>2011-03-27T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/package-news/ggtree-in-Bioconductor-3.1</loc>
+    <lastmod>2015-01-19T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/package-news/ggtree-paper-published</loc>
+    <lastmod>2016-08-16T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://quartz.jzhao.xyz/package-news/rho-pre-release</loc>
     <lastmod>2026-07-14T00:00:00.000Z</lastmod>
@@ -113,11 +263,65 @@
     <loc>https://quartz.jzhao.xyz/package-news/%E5%AE%89%E8%A3%85enrichplot%E5%8F%8A%E5%8D%87%E7%BA%A7clusterProfiler</loc>
     <lastmod>2018-03-12T00:00:00.000Z</lastmod>
   </url><url>
+    <loc>https://quartz.jzhao.xyz/phylogenetics/ggtree/Annotate-a-phylogenetic-tree-with-insets</loc>
+    <lastmod>2016-01-11T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/phylogenetics/ggtree/embed-images-in-ggplot2-via-subview-and-annotate-a-phylogenetic-tree-with-images-using-inset-function</loc>
+    <lastmod>2016-03-20T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/phylogenetics/ggtree/ggtree-annotate-phylogenetic-tree-with-local-images</loc>
+    <lastmod>2015-08-01T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/phylogenetics/ggtree/ggtree-with-funny-fonts</loc>
+    <lastmod>2015-06-12T00:00:00.000Z</lastmod>
+  </url><url>
     <loc>https://quartz.jzhao.xyz/phylogenetics/ggtree/ggtree_hex_sticker</loc>
     <lastmod>2016-11-20T00:00:00.000Z</lastmod>
   </url><url>
+    <loc>https://quartz.jzhao.xyz/phylogenetics/ggtree/subview</loc>
+    <lastmod>2015-08-31T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/phylogenetics/ggtree/tweets-of-ggtree</loc>
+    <lastmod>2016-02-23T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/phylogenetics/ggtree/%E4%BD%BF%E7%94%A8ggtree%E5%AE%9E%E7%8E%B0%E8%BF%9B%E5%8C%96%E6%A0%91%E7%9A%84%E5%8F%AF%E8%A7%86%E5%8C%96%E5%92%8C%E6%B3%A8%E9%87%8A</loc>
+    <lastmod>2016-03-09T00:00:00.000Z</lastmod>
+  </url><url>
     <loc>https://quartz.jzhao.xyz/phylogenetics/ggtree/%E5%8F%AF%E4%BA%A4%E4%BA%92%E7%9A%84ggtree</loc>
     <lastmod>2025-12-18T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/phylogenetics/treeio/convert-graphic-object-to-tree-object-using-treeio</loc>
+    <lastmod>2017-01-03T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/r-programming/R--and--C++-integration</loc>
+    <lastmod>2012-06-13T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/r-programming/R-3.5.0%E5%8F%91%E5%B8%83%EF%BC%8C%E5%8F%88%E8%AF%A5%E5%8D%87%E7%BA%A7%E4%BA%86</loc>
+    <lastmod>2018-04-25T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/r-programming/R-pkgs/scholar%E5%8C%85%E6%A3%80%E7%B4%A2%E6%9C%9F%E5%88%8A%E5%BD%B1%E5%93%8D%E5%9B%A0%E5%AD%90%EF%BC%882018%E5%B9%B4%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC%EF%BC%89</loc>
+    <lastmod>2018-07-03T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/r-programming/R-pkgs/%E4%B8%80%E4%B8%AA%E7%94%A8%E4%B8%8D%E4%BA%86%E7%9A%84R%E5%8C%85%E5%92%8C%E4%B8%80%E4%B8%AA404%E7%9A%84%E7%BD%91%E7%AB%99</loc>
+    <lastmod>2017-11-09T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/r-programming/formatR</loc>
+    <lastmod>2010-04-27T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/r-programming/upgrade-R---F77-cause-compilation-error</loc>
+    <lastmod>2010-10-20T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/r-programming/%E5%88%9B%E5%BB%BAR%E5%8C%85</loc>
+    <lastmod>2008-12-07T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/r-programming/%E5%A6%82%E4%BD%95%E6%95%99%E7%94%9F%E7%89%A9%E5%AD%A6%E7%94%9F%E4%BD%BF%E7%94%A8R%E7%BC%96%E7%A8%8B</loc>
+    <lastmod>2012-02-27T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/r-programming/%E5%AE%89%E8%A3%85%E5%BC%80%E5%8F%91%E7%89%88BioC</loc>
+    <lastmod>2010-04-21T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/r-programming/%E6%9B%B4%E6%96%B0R</loc>
+    <lastmod>2010-04-23T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://quartz.jzhao.xyz/single-cell/01-data-and-batch-effect</loc>
     <lastmod>2026-01-14T00:00:00.000Z</lastmod>
@@ -146,20 +350,158 @@
     <loc>https://quartz.jzhao.xyz/tools/benchmark</loc>
     <lastmod>2026-02-11T00:00:00.000Z</lastmod>
   </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/bioinformatics-tools/literature/2018%E6%9C%80%E6%96%B0%E5%8F%AF%E7%94%A8%E7%9A%84sci-hub%E9%95%9C%E5%83%8F+%E6%A1%8C%E9%9D%A2%E7%89%88%E7%A8%8B%E5%BA%8F</loc>
+    <lastmod>2018-01-18T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/bioinformatics-tools/%E6%8E%A8%E8%8D%90firefox%E6%8F%92%E4%BB%B6biobar</loc>
+    <lastmod>2008-08-05T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/blogging/highlight-R-syntax-in-wordpress-using-wp-codebox</loc>
+    <lastmod>2010-10-11T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/blogging/latex-for-wordpress</loc>
+    <lastmod>2012-11-26T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/blogging/modified-wp-codebox-to-highlight-R-code-as-in-Pretty-R</loc>
+    <lastmod>2012-12-06T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/blogging/new-blog-site</loc>
+    <lastmod>2011-03-17T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/blogging/%E5%8D%9A%E5%AE%A2%E8%BD%ACWordPress</loc>
+    <lastmod>2008-09-30T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/blogging/%E5%96%9C%E6%96%B0%E5%8E%8C%E6%97%A7%E4%B9%8Bhello-Hugo</loc>
+    <lastmod>2015-12-04T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/blogging/%E5%A2%9E%E5%8A%A0%E8%AF%84%E8%AE%BA%E8%A1%A8%E6%83%85</loc>
+    <lastmod>2010-05-29T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/blogging/%E9%99%90%E5%88%B6blog%E7%9A%84%E8%AE%BF%E9%97%AE</loc>
+    <lastmod>2009-06-09T00:00:00.000Z</lastmod>
+  </url><url>
     <loc>https://quartz.jzhao.xyz/tools/edify-intro</loc>
-    <lastmod>2026-12-26T06:17:59.000Z</lastmod>
+    <lastmod>2026-12-26T09:35:37.000Z</lastmod>
   </url><url>
     <loc>https://quartz.jzhao.xyz/tools/environment</loc>
     <lastmod>2026-08-08T00:00:00.000Z</lastmod>
   </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/Fences-%E6%A1%8C%E9%9D%A2%E5%9B%BE%E6%A0%87%E5%88%86%E7%B1%BB%E5%B7%A5%E5%85%B7</loc>
+    <lastmod>2009-03-28T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/Funtoo</loc>
+    <lastmod>2009-10-16T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/Install-Emacs-on-Mac</loc>
+    <lastmod>2013-09-10T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/Macbook-Pro-%E5%8F%8C%E7%B3%BB%E7%BB%9F%E8%AE%B0</loc>
+    <lastmod>2015-07-24T00:00:00.000Z</lastmod>
+  </url><url>
     <loc>https://quartz.jzhao.xyz/tools/os/Omarchy</loc>
     <lastmod>2026-08-30T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/Run-remote-R-in-Emacs-with-ESS</loc>
+    <lastmod>2013-11-14T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/Screen%E4%BD%BF%E5%BE%97%E8%BF%9C%E7%A8%8B%E7%BB%88%E7%AB%AF%E6%9B%B4%E5%8A%A0%E6%9C%89%E6%95%88%E7%8E%87</loc>
+    <lastmod>2008-08-08T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/USB%E5%90%AF%E5%8A%A8%E7%9B%98-Linux+WinPE</loc>
+    <lastmod>2010-01-13T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/Xmarks%E5%90%8C%E6%AD%A5%E5%88%B0%E8%87%AA%E5%B7%B1%E7%9A%84%E5%9C%B0%E7%9B%98</loc>
+    <lastmod>2009-11-07T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/babylon-%E4%B8%80%E4%B8%AA%E5%BE%88%E5%A5%BD%E7%94%A8%E7%9A%84%E8%AF%8D%E5%85%B8</loc>
+    <lastmod>2009-09-22T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/gperiodic%EF%BC%9A%E5%85%83%E7%B4%A0%E5%91%A8%E6%9C%9F%E8%A1%A8</loc>
+    <lastmod>2008-08-25T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/migrate-from-tetex-to-texlive</loc>
+    <lastmod>2011-12-23T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/pkgsrc-tips</loc>
+    <lastmod>2007-05-14T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/qvwm%E7%AA%97%E5%8F%A3%E7%AE%A1%E7%90%86%E5%99%A8%E7%9A%84windows2000%E4%B8%BB%E9%A2%98</loc>
+    <lastmod>2006-06-24T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/screen-shot</loc>
+    <lastmod>2011-06-28T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/screenshot</loc>
+    <lastmod>2007-06-16T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/wine-doors</loc>
+    <lastmod>2009-10-20T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://quartz.jzhao.xyz/tools/os/workbuddy-linux-wine</loc>
     <lastmod>2026-09-15T00:00:00.000Z</lastmod>
   </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/%E4%B8%80%E6%AC%A1%E8%A7%A3%E5%86%B3%E6%89%80%E6%9C%89%E4%BB%A3%E7%90%86%E9%97%AE%E9%A2%98</loc>
+    <lastmod>2018-09-30T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/%E4%BF%AE%E6%94%B9QQ%E7%99%BB%E5%BD%95%E7%95%8C%E9%9D%A2</loc>
+    <lastmod>2008-09-23T00:00:00.000Z</lastmod>
+  </url><url>
     <loc>https://quartz.jzhao.xyz/tools/os/%E5%90%88%E4%BD%93%E4%B8%AD%E7%9A%84%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F</loc>
     <lastmod>2017-08-29T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/%E5%9C%A864%E4%BD%8D%E7%8E%AF%E5%A2%83%E4%B8%8B%E7%BC%96%E8%AF%9132%E4%BD%8D%E7%9A%84%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F</loc>
+    <lastmod>2008-09-23T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/%E5%9C%A8emacs%E9%87%8C%E4%BD%BF%E7%94%A8maxima</loc>
+    <lastmod>2005-05-28T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/%E5%9C%A8linux%E4%B8%8B%E5%AF%B9NTFS%E8%BF%9B%E8%A1%8C%E8%AF%BB%E5%86%99</loc>
+    <lastmod>2008-08-09T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/%E5%9C%A8word%E9%87%8C%E4%BD%BF%E7%94%A8latex</loc>
+    <lastmod>2009-03-10T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/%E5%A4%87%E4%BB%BD%E8%8B%B9%E6%9E%9C%E7%A1%AC%E7%9B%98%E7%9A%84%E6%95%B0%E6%8D%AE</loc>
+    <lastmod>2008-09-29T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/%E5%A4%A7%E7%88%B1-%E6%96%87%E6%B3%89%E9%A9%BF%E6%AD%A3%E9%BB%91-%E5%AD%97%E9%AB%94</loc>
+    <lastmod>2009-10-28T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/%E5%AE%89%E8%A3%85gentoo-china-overlay</loc>
+    <lastmod>2009-10-28T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/%E6%88%91%E5%88%B6%E4%BD%9C%E7%9A%84pkgsrc</loc>
+    <lastmod>2007-05-16T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/%E6%95%99%E4%BD%A0%E5%A6%82%E4%BD%95%E8%97%8F%E4%B8%8D%E6%83%B3%E8%A2%AB%E7%9C%8B%E5%88%B0%E7%9A%84%E6%97%A5%E8%AE%B0</loc>
+    <lastmod>2008-09-23T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/%E6%9B%B4%E6%94%B9%E7%99%BE%E5%BA%A6%E4%BA%91%E5%90%8C%E6%AD%A5%E7%9B%98%E8%B7%AF%E5%BE%84</loc>
+    <lastmod>2014-05-05T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/%E7%94%A8wget%E4%B8%8B%E8%BD%BD%E6%95%B4%E4%B8%AA%E7%BD%91%E7%AB%99</loc>
+    <lastmod>2007-11-15T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/%E7%A9%BF%E9%80%8F%E9%99%A2%E5%86%85%E7%9A%84%E4%BB%A3%E7%90%86</loc>
+    <lastmod>2008-09-28T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/%E7%BD%91%E7%BB%9C%E6%97%A0%E9%9A%9C%E7%A2%8D</loc>
+    <lastmod>2011-03-30T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/%E8%87%AA%E5%8A%A8ghost</loc>
+    <lastmod>2010-08-24T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/%E8%AE%B2%E6%96%B9%E8%A8%80%E7%9A%84%E8%BD%AF%E4%BB%B6</loc>
+    <lastmod>2009-04-17T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/%E8%BF%98%E5%8E%9F%E8%BF%85%E9%9B%B7%E7%9A%84url</loc>
+    <lastmod>2008-10-05T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/%E9%80%9A%E8%BF%87VNC%E8%BF%9E%E6%8E%A5Linux%E8%BF%9C%E7%A8%8B%E6%A1%8C%E9%9D%A2</loc>
+    <lastmod>2015-09-15T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/tools/os/%E9%80%9A%E8%BF%87%E5%B1%80%E5%9F%9F%E7%BD%91%E5%9C%A8linux%E4%B8%8B%E4%BD%BF%E7%94%A8windows%E7%9A%84%E7%A8%8B%E5%BA%8F</loc>
+    <lastmod>2008-09-22T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://quartz.jzhao.xyz/tools/%E4%B8%80%E4%B8%AA%E5%BF%AB%E6%8D%B7%E9%94%AE%E6%90%9E%E5%AE%9A%E8%BF%9C%E7%A8%8B%E6%89%A7%E8%A1%8C</loc>
     <lastmod>2025-12-01T00:00:00.000Z</lastmod>
@@ -177,13 +519,34 @@
     <lastmod>2025-10-12T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://quartz.jzhao.xyz/tools/%E8%BF%9C%E7%A8%8B%E6%96%B9%E6%A1%88</loc>
-    <lastmod>2026-12-26T06:17:59.000Z</lastmod>
+    <lastmod>2026-12-26T09:35:37.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/visualization/emojifont/Font-Awesome-supported-in-emojifont</loc>
+    <lastmod>2016-03-14T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/visualization/emojifont/use-emoji-font-in-R</loc>
+    <lastmod>2015-12-16T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://quartz.jzhao.xyz/visualization/ggplot2/Use_ggplot2</loc>
     <lastmod>2017-01-11T00:00:00.000Z</lastmod>
   </url><url>
+    <loc>https://quartz.jzhao.xyz/visualization/ggplot2/bubble-chart-by-using-ggplot2</loc>
+    <lastmod>2010-12-01T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/visualization/ggplot2/draw-chinese-character-Jiong-using-ggplot2</loc>
+    <lastmod>2012-02-17T00:00:00.000Z</lastmod>
+  </url><url>
     <loc>https://quartz.jzhao.xyz/visualization/ggplot2/ggplot2%E4%BD%9C%E5%9B%BE5%E6%8B%9B%EF%BC%9A%E3%80%8AR%E5%85%A5%E9%97%A825%E4%B8%AA%E8%8F%9C%E8%B0%B1%E3%80%8B%E4%B8%AD%E6%89%80%E6%9C%89%E5%9B%BE%E7%89%87%E7%9A%84ggplot2%E7%89%88%E6%9C%AC</loc>
     <lastmod>2018-06-22T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/visualization/ggplot2/violin-plot</loc>
+    <lastmod>2012-02-07T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/visualization/ggplot2/%E7%94%BB%E5%9B%BE%E7%BB%99%E7%82%B9%E5%88%86%E7%BB%84_</loc>
+    <lastmod>2018-03-20T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/visualization/heatmap/%E7%94%A8ggplot2%E7%94%BBheatmap</loc>
+    <lastmod>2010-02-06T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://quartz.jzhao.xyz/visualization/misc/2018%E5%B9%B4useR%E4%BC%9A%E8%AE%AE%E7%9A%84%E4%B8%80%E9%81%93%E9%A3%8E%E6%99%AF%E7%BA%BF</loc>
     <lastmod>2018-07-20T00:00:00.000Z</lastmod>
@@ -194,14 +557,32 @@
     <loc>https://quartz.jzhao.xyz/visualization/misc/DNA%E5%BA%8F%E5%88%97%E9%87%8D%E7%BB%84%E5%8F%AF%E8%A7%86%E5%8C%96%E6%96%B9%E6%B3%95</loc>
     <lastmod>2019-01-29T00:00:00.000Z</lastmod>
   </url><url>
+    <loc>https://quartz.jzhao.xyz/visualization/misc/GDP</loc>
+    <lastmod>2012-08-27T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/visualization/misc/Motion-charts-by-googleVis</loc>
+    <lastmod>2011-01-12T00:00:00.000Z</lastmod>
+  </url><url>
     <loc>https://quartz.jzhao.xyz/visualization/misc/aplot%E7%9A%84legend%E7%BB%88%E4%BA%8E%E4%B8%8D%E7%94%A8%E9%9D%A0%E7%8E%84%E5%AD%A6%E4%BA%86</loc>
     <lastmod>2026-06-28T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://quartz.jzhao.xyz/visualization/misc/cast3d-intro</loc>
     <lastmod>2026-05-15T00:00:00.000Z</lastmod>
   </url><url>
+    <loc>https://quartz.jzhao.xyz/visualization/misc/happy-valentine</loc>
+    <lastmod>2012-02-14T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/visualization/misc/love-function-plot</loc>
+    <lastmod>2011-08-06T00:00:00.000Z</lastmod>
+  </url><url>
     <loc>https://quartz.jzhao.xyz/visualization/misc/plotbb2026</loc>
     <lastmod>2026-01-16T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/visualization/misc/scilab%E4%B8%89%E7%BB%B4%E5%B9%B3%E9%9D%A2%E7%BB%98%E5%9B%BE</loc>
+    <lastmod>2007-05-03T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/visualization/misc/visualizing-reassortment-history-using-seqcombo</loc>
+    <lastmod>2017-12-05T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://quartz.jzhao.xyz/visualization/misc/%E4%B8%80%E5%A4%A7%E6%B3%A2%E8%B4%B4%E7%BA%B8%E6%9D%A5%E8%A2%AD</loc>
     <lastmod>2017-06-30T00:00:00.000Z</lastmod>
@@ -211,6 +592,9 @@
   </url><url>
     <loc>https://quartz.jzhao.xyz/visualization/misc/%E5%9D%90%E6%A0%87%E8%BD%B4%E6%88%AA%E6%96%AD%E9%82%A3%E7%82%B9%E4%BA%8B%E4%B8%80%E7%AF%87%E8%AF%B4%E5%AE%8C</loc>
     <lastmod>2026-10-20T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/visualization/misc/%E6%88%91%E4%B8%8D%E4%BC%9A%E7%94%A8illustrator%EF%BC%8C%E5%8F%AA%E4%BC%9A%E7%94%A8ppt%EF%BC%81</loc>
+    <lastmod>2019-04-01T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://quartz.jzhao.xyz/visualization/misc/%E6%8B%BC%E5%9B%BE%E8%BF%98%E8%83%BD%E6%8A%8A%E4%BD%A0%E7%94%BB%E5%9B%BE%E7%9A%84%E4%BA%94%E6%AF%9B%E7%89%B9%E6%95%88%E7%BB%99%E5%90%83%E4%BA%86%E4%B8%8D%E6%88%90%EF%BC%9F</loc>
     <lastmod>2021-12-09T00:00:00.000Z</lastmod>
@@ -223,6 +607,9 @@
   </url><url>
     <loc>https://quartz.jzhao.xyz/visualization/misc/%E7%94%A8-R-%E8%AF%AD%E8%A8%80%E6%8A%8A%E2%80%9C%E5%B1%8E%E2%80%9D%E7%94%BB%E5%87%BA%E6%9D%A5%EF%BC%9A%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96%E7%9A%84%E6%9E%81%E7%AB%AF%E6%A1%88%E4%BE%8B</loc>
     <lastmod>2025-12-28T00:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://quartz.jzhao.xyz/visualization/misc/%E7%94%A8igraph%E7%94%BB%E8%A7%84%E5%88%99%E5%9B%BE</loc>
+    <lastmod>2010-06-30T00:00:00.000Z</lastmod>
   </url><url>
     <loc>https://quartz.jzhao.xyz/visualization/misc/%E9%95%BF%E5%9B%BE%E6%8A%98%E6%88%90%E5%87%A0%E8%A1%8C%E6%8C%A4%E7%9A%84%E5%9C%B0%E6%96%B9%E6%94%BE%E5%A4%A7</loc>
     <lastmod>2026-10-20T00:00:00.000Z</lastmod>
