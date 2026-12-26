@@ -7,64 +7,64 @@
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
     <title>告别“对着富集列表发呆”！clusterProfiler 引入 AI 多智能体，一键挖掘生物学故事</title>
-    <link>https://quartz.jzhao.xyz/01_Development/documentation/clusterProfiler/interpret/multi-agent-interpretation</link>
-    <guid>https://quartz.jzhao.xyz/01_Development/documentation/clusterProfiler/interpret/multi-agent-interpretation</guid>
+    <link>https://quartz.jzhao.xyz/enrichment/interpret/multi-agent-interpretation</link>
+    <guid>https://quartz.jzhao.xyz/enrichment/interpret/multi-agent-interpretation</guid>
     <description><![CDATA[  导读：做完富集分析，面对几十条 KEGG 通路，你是否依然感到迷茫？“细胞周期”和“DNA修复”同时出现意味着什么？核心转录因子是谁？本文将介绍 clusterProfiler 最新引入的“多智能体（Multi-Agent）”解读模式，利用 DeepSeek 等大模型，通过“清洗-侦探-叙事”三步走策略，帮你从枯燥的列表中还原出鲜活的生物学故事。 深夜实验室的“灵魂拷问” 你是否有过这样的经历： 凌晨两点，你终于跑完了 RNA-seq 流程，拿到了差异基因列表。满怀期待地运行了 enrichKEGG，屏幕上跳出了 50 条显著通路： Cell cycle DNA replication Ri... ]]></description>
-    <pubDate>Wed, 23 Dec 2026 05:02:07 GMT</pubDate>
+    <pubDate>Sat, 26 Dec 2026 06:10:04 GMT</pubDate>
   </item><item>
     <title>我刚做了一个叫 edify 的 R 包，想把“教学流程”也写成代码</title>
-    <link>https://quartz.jzhao.xyz/01_Development/documentation/edify/edify-intro</link>
-    <guid>https://quartz.jzhao.xyz/01_Development/documentation/edify/edify-intro</guid>
+    <link>https://quartz.jzhao.xyz/tools/edify-intro</link>
+    <guid>https://quartz.jzhao.xyz/tools/edify-intro</guid>
     <description><![CDATA[ 最近这段时间，我一直在想一件事：我们已经很习惯把分析流程写成代码了，但教学流程其实还没有被真正写成代码。 数据读取、预处理、建模、可视化、报告生成，这些环节在 R 里都已经很自然。我们会写函数，会写 package，会把一整套分析步骤做成可复用工作流。可一旦到了“教别人学会这件事”，很多时候流程又退回到了文档、聊天、截图、会议演示和临场发挥。老师脑子里明明有一套非常清楚的教学路径：先看什么，再做什么，哪里容易错，错了该怎么提醒，什么时候给 hint，什么时候应该让学生自己再想一轮；但这套东西，过去通常没有一个很好的承载形式。 我最近刚做了一个新的 R 包，叫 edify。它想做的事情，说大不大... ]]></description>
-    <pubDate>Wed, 23 Dec 2026 05:02:07 GMT</pubDate>
+    <pubDate>Sat, 26 Dec 2026 06:10:04 GMT</pubDate>
   </item><item>
-    <title>Guangchuang Yu&#039;s Blog</title>
-    <link>https://quartz.jzhao.xyz/</link>
-    <guid>https://quartz.jzhao.xyz/</guid>
-    <description><![CDATA[ 欢迎来到余光创的博客，主要记录本人在科研工作中的一些经验与思考、科研进展和学习笔记。 课题组主页 主页：yulab-smu.top/ GitHub：github.com/YuLab-SMU 课题组公众号 欢迎关注课题组 公众号：YuLabSMU。. ]]></description>
-    <pubDate>Wed, 23 Dec 2026 05:02:07 GMT</pubDate>
+    <title>回老家忘带电脑？我用这套“口袋办公”方案把活儿救回来了（亲测）</title>
+    <link>https://quartz.jzhao.xyz/tools/%E8%BF%9C%E7%A8%8B%E6%96%B9%E6%A1%88</link>
+    <guid>https://quartz.jzhao.xyz/tools/%E8%BF%9C%E7%A8%8B%E6%96%B9%E6%A1%88</guid>
+    <description><![CDATA[  NOTE 10年前手握500块不到的手机在假装干活；现在是真的能把事办完。 每逢节假日，“随时随地准备干活”似乎成了现代打工人的某种“宿命”。 我最怕的不是加班本身，而是那种“人已经到老家了，电脑还在城里”的尴尬：亲戚家客厅信号满格、零食管够，你却一边陪聊一边心里发虚——万一线上出点小问题怎么办？ 后来我索性把思路反过来：假期不背电脑包，但把家里/办公室那台电脑变成常驻的“后台”。手机只负责连接、下指令，重活还是那台电脑在跑。 只要你的工作流里有一部分能用终端（Terminal）或命令行搞定（拉代码、跑脚本、改配置、看日志），一台手机就够当救命稻草。 今天分享一套我反复用过的移动端极简办公方... ]]></description>
+    <pubDate>Sat, 26 Dec 2026 06:10:04 GMT</pubDate>
   </item><item>
-    <title>一章书发表：AI 预测药物毒性和副作用</title>
-    <link>https://quartz.jzhao.xyz/03_Manuscript/NEWS/%E4%B8%80%E7%AB%A0%E4%B9%A6%E5%8F%91%E8%A1%A8%EF%BC%9AAI%E9%A2%84%E6%B5%8B%E8%8D%AF%E7%89%A9%E6%AF%92%E6%80%A7%E5%92%8C%E5%89%AF%E4%BD%9C%E7%94%A8</link>
-    <guid>https://quartz.jzhao.xyz/03_Manuscript/NEWS/%E4%B8%80%E7%AB%A0%E4%B9%A6%E5%8F%91%E8%A1%A8%EF%BC%9AAI%E9%A2%84%E6%B5%8B%E8%8D%AF%E7%89%A9%E6%AF%92%E6%80%A7%E5%92%8C%E5%89%AF%E4%BD%9C%E7%94%A8</guid>
-    <description><![CDATA[ Springer 的 Methods in Molecular Biology 系列出了本新书，《Artificial Intelligence and Precision Medicine》，第 3103 卷，Tao Huang 主编，32 章，分六个部分。第 18 章是我们写的，AI for Drug Toxicity and Side Effects Prediction，437 到 458 页。 作者是李睿江、武连莲、余光创、何松和伯晓晨。李睿江、何松、伯晓晨在军事医学研究院，武连莲在西安交通大学，余光创在南方医科大学。何松和余光创为共同通讯作者。章节 2026 年 11 月在线发表，... ]]></description>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <title>坐标轴截断那点事，一篇说完</title>
+    <link>https://quartz.jzhao.xyz/visualization/misc/%E5%9D%90%E6%A0%87%E8%BD%B4%E6%88%AA%E6%96%AD%E9%82%A3%E7%82%B9%E4%BA%8B%E4%B8%80%E7%AF%87%E8%AF%B4%E5%AE%8C</link>
+    <guid>https://quartz.jzhao.xyz/visualization/misc/%E5%9D%90%E6%A0%87%E8%BD%B4%E6%88%AA%E6%96%AD%E9%82%A3%E7%82%B9%E4%BA%8B%E4%B8%80%E7%AF%87%E8%AF%B4%E5%AE%8C</guid>
+    <description><![CDATA[  [!一句话版本：ggbreak 从 0.0.1 到 0.2.x 的截断功能，一篇收齐：scale_x_break() / scale_y_break() 设置断点，同一个轴想切几刀就叠几个；断口可以画斜杠、调缝宽、自定义刻度；scales 决定每段占多宽；分面、双轴、coord_flip()、patchwork 都接得住。] 2021年5月8号，校内杨老师组织的小型会议上，我讲了 ggtree，朱老师问我，枝长特别长的情况下，能不能截断。 我以前是觉得，坐标轴有啥好截断的，做个数据转换（比如 log）就行了。这一问，让我想到数据就单纯只是有 outliers，而 outliers 是有意义的... ]]></description>
+    <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
   </item><item>
-    <title>转录组：我不停地要，要到你想逃</title>
-    <link>https://quartz.jzhao.xyz/03_Manuscript/NEWS/%E6%96%87%E7%AB%A0%E5%8F%91%E8%A1%A8%EF%BC%9A%E8%BD%AC%E5%BD%95%E7%BB%84---%E6%88%91%E4%B8%8D%E5%81%9C%E5%9C%B0%E8%A6%81%EF%BC%8C%E8%A6%81%E5%88%B0%E4%BD%A0%E6%83%B3%E9%80%83</link>
-    <guid>https://quartz.jzhao.xyz/03_Manuscript/NEWS/%E6%96%87%E7%AB%A0%E5%8F%91%E8%A1%A8%EF%BC%9A%E8%BD%AC%E5%BD%95%E7%BB%84---%E6%88%91%E4%B8%8D%E5%81%9C%E5%9C%B0%E8%A6%81%EF%BC%8C%E8%A6%81%E5%88%B0%E4%BD%A0%E6%83%B3%E9%80%83</guid>
-    <description><![CDATA[ 你可能见过这样的图： UMAP 上一串细胞被拟时序排成一条链，箭头从左上画到右下，正文写”细胞沿此轨迹由 A 分化为 B”。 一份表达矩阵，通路打分跑完，写”XX 通路被显著激活”，下一段就升级成”提示 XX 通路驱动 YY”。 一张 CellChat 点图，配一句”XX 与 YY 之间存在通讯，介导了……”。 这三张图单看都没毛病。凑在一起，就是转录组在替我们看它根本看不见的东西：时间、功能、因果、空间。它真正看得见的只有一件事，此刻这一管细胞里，哪些转录本有多少条。 我们在 Trends in Genetics 上发了一篇 Opinion：Design Foresight and Mode... ]]></description>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <title>长图折成几行，挤的地方放大</title>
+    <link>https://quartz.jzhao.xyz/visualization/misc/%E9%95%BF%E5%9B%BE%E6%8A%98%E6%88%90%E5%87%A0%E8%A1%8C%E6%8C%A4%E7%9A%84%E5%9C%B0%E6%96%B9%E6%94%BE%E5%A4%A7</link>
+    <guid>https://quartz.jzhao.xyz/visualization/misc/%E9%95%BF%E5%9B%BE%E6%8A%98%E6%88%90%E5%87%A0%E8%A1%8C%E6%8C%A4%E7%9A%84%E5%9C%B0%E6%96%B9%E6%94%BE%E5%A4%A7</guid>
+    <description><![CDATA[  [!一句话版本：scale_wrap() 把往右边要空间变成往下边要空间，长坐标轴折成几行，现在分类变量也能用；数据里没有大段空白可截的时候，别用 break，用 scale_x_cut() / scale_y_cut() 直接切片，把挤的那一块拎出来放大。] 往下面要空间 当一个序列型（比如说时间序列）的数据很长的时候，是不容易看到细节的，最主要是打印在A4纸上，空间有限，把它像B图一样，分成几行，就好了，把往右边要空间的需求，变成了往下边要空间。右边空间要不来，但下面有的是。 另一方面，比如时间序列吧，比如新冠疫情的数据吧，分成几行还有一个好处，可以比较不同周期的同一时间点的数据。 这个... ]]></description>
+    <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
   </item><item>
-    <title>base graphics 缺的不是功能，是一套语法</title>
-    <link>https://quartz.jzhao.xyz/09_%E5%85%AC%E4%BC%97%E5%8F%B7%E6%96%87%E7%AB%A0/R%E5%8C%85%E5%BC%80%E5%8F%91/2026-12-14-base-graphics-%E7%BC%BA%E7%9A%84%E4%B8%8D%E6%98%AF%E5%8A%9F%E8%83%BD%EF%BC%8C%E6%98%AF%E4%B8%80%E5%A5%97%E8%AF%AD%E6%B3%95</link>
-    <guid>https://quartz.jzhao.xyz/09_%E5%85%AC%E4%BC%97%E5%8F%B7%E6%96%87%E7%AB%A0/R%E5%8C%85%E5%BC%80%E5%8F%91/2026-12-14-base-graphics-%E7%BC%BA%E7%9A%84%E4%B8%8D%E6%98%AF%E5%8A%9F%E8%83%BD%EF%BC%8C%E6%98%AF%E4%B8%80%E5%A5%97%E8%AF%AD%E6%B3%95</guid>
-    <description><![CDATA[  [!一句话版本：plotbb 把图形语法搭在 base graphics 上，图还是普通的 base 图，数据、映射、图层、标度、图例、分面却都成了对象，能当成数据来改。] plotbb 是我写的一个 R 包，一句话概括：图形语法，base 的底子。 图形语法不是 ggplot2 的专利。 提到它，默认反应是 ggplot2，是 grid，是背后那一整套图形模型；提到 base graphics，默认反应是 plot()、points()、lines()，一行接一行往上糊的过程式代码。两件事被一条等号拴着，拴了很多年。 这条等号是被人默认出来的，R 本身没这么规定。 图形语法真正要的只有三件... ]]></description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <title>你的断轴图里，藏着一根30层楼高的柱子</title>
+    <link>https://quartz.jzhao.xyz/visualization/misc/%E4%BD%A0%E7%9A%84%E6%96%AD%E8%BD%B4%E5%9B%BE%E9%87%8C%E8%97%8F%E7%9D%80%E4%B8%80%E6%A0%B930%E5%B1%82%E6%A5%BC%E9%AB%98%E7%9A%84%E6%9F%B1%E5%AD%90</link>
+    <guid>https://quartz.jzhao.xyz/visualization/misc/%E4%BD%A0%E7%9A%84%E6%96%AD%E8%BD%B4%E5%9B%BE%E9%87%8C%E8%97%8F%E7%9D%80%E4%B8%80%E6%A0%B930%E5%B1%82%E6%A5%BC%E9%AB%98%E7%9A%84%E6%9F%B1%E5%AD%90</guid>
+    <description><![CDATA[  [!一句话版本：断轴不是把数据切了，是靠面板遮住。被遮住的几何照样交给设备，矢量设备老老实实写进文件，一根990的柱子能写出30个面板高的矩形，Illustrator直接拒绝粘贴。现在这些几何都被裁回面板边缘了，画出来一模一样。而有一类我故意没裁，就是线，正因为没裁，断口上那截断线才补得回来。] 前阵子收到一个 issue，标题就是 Illustrator 的一句报错。他说用 ggplot2 加 ggbreak 存了个 PDF，想粘到另一个文档里，粘不进去，AI 给他甩了这么一句： can&#039;t paste object. ]]></description>
+    <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
   </item><item>
-    <title>翻译文件，格式还在</title>
-    <link>https://quartz.jzhao.xyz/09_%E5%85%AC%E4%BC%97%E5%8F%B7%E6%96%87%E7%AB%A0/R%E5%8C%85%E5%BC%80%E5%8F%91/2026-12-14-%E7%BF%BB%E8%AF%91%E6%96%87%E4%BB%B6%EF%BC%8C%E6%A0%BC%E5%BC%8F%E8%BF%98%E5%9C%A8</link>
-    <guid>https://quartz.jzhao.xyz/09_%E5%85%AC%E4%BC%97%E5%8F%B7%E6%96%87%E7%AB%A0/R%E5%8C%85%E5%BC%80%E5%8F%91/2026-12-14-%E7%BF%BB%E8%AF%91%E6%96%87%E4%BB%B6%EF%BC%8C%E6%A0%BC%E5%BC%8F%E8%BF%98%E5%9C%A8</guid>
-    <description><![CDATA[  [!一句话版本：翻译整份文件还能保住格式，靠的是只动文字节点，别的地方一律不碰。] 有人发我一份 Word 文档，说帮我翻成英文。我打开一看，标题、表格、加粗、脚注，一样不少。 这种文件，翻译本身不难，难的是翻完之后它还得长成原来的样子。把文字复制出来，丢进翻译网站，翻完再贴回去，格式基本就废了，表格散成一坨，加粗没了，标题变正文。 所以真正要解决的问题，是怎么在翻译的时候，把格式留在原地。 先跑一遍看看 讲原理之前，先看它真跑起来是什么样。我找了三份小文件，docx、pptx、qmd 各一份，都用 DeepSeek 翻成中文，一个函数一行。 library(fanyi) set_trans... ]]></description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <title>断轴图谁都处不好</title>
+    <link>https://quartz.jzhao.xyz/visualization/misc/%E6%96%AD%E8%BD%B4%E5%9B%BE%E8%B0%81%E9%83%BD%E5%A4%84%E4%B8%8D%E5%A5%BD</link>
+    <guid>https://quartz.jzhao.xyz/visualization/misc/%E6%96%AD%E8%BD%B4%E5%9B%BE%E8%B0%81%E9%83%BD%E5%A4%84%E4%B8%8D%E5%A5%BD</guid>
+    <description><![CDATA[  [!一句话版本：ggbreak 的图不是普通的 ggplot 对象，这一个事实同时解释了两件事：两个 scale 一起上会一个嵌在另一个里面，别的拼图包会把断轴静默吃掉。以前它俩都只画错不报错，现在组合非法就在画图前拦住，拼图那条路则从 ggplotGrob() 的根上修好了，套 print() 的土办法可以扔了。] 有人问我：scale_wrap 和 scale_y_break 能不能一起用？不能的话，能不能加这个功能？ 我当时的回答是「不支持」。但我没想到的是，不支持的方式有两种，而我给出的那一种是最坏的。 另一件事是个老 issue，2022 年 3 月提的，原话是「断轴图用 patc... ]]></description>
+    <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
   </item><item>
-    <title>词典何必是词典</title>
-    <link>https://quartz.jzhao.xyz/09_%E5%85%AC%E4%BC%97%E5%8F%B7%E6%96%87%E7%AB%A0/R%E5%8C%85%E5%BC%80%E5%8F%91/2026-12-14-%E8%AF%8D%E5%85%B8%E4%BD%95%E5%BF%85%E6%98%AF%E8%AF%8D%E5%85%B8</link>
-    <guid>https://quartz.jzhao.xyz/09_%E5%85%AC%E4%BC%97%E5%8F%B7%E6%96%87%E7%AB%A0/R%E5%8C%85%E5%BC%80%E5%8F%91/2026-12-14-%E8%AF%8D%E5%85%B8%E4%BD%95%E5%BF%85%E6%98%AF%E8%AF%8D%E5%85%B8</guid>
-    <description><![CDATA[  [!一句话版本：有道那条 API 路子查词只给一句翻译加一个链接。ydict 改成让大模型现场写词条，才真正做到了要交 30 万才能有的效果。] 《fanyi支持有道智云，每年立省30万！》这篇文章，我还记得，youdao把它的词典给封死了，然后一年要价30万，还不如去抢。当年我是用了有道的翻译接口，翻译一下，然后加一个网页链接指向词典。属于变相能凑和着用，但实在是太寒酸，食之无味。 后来我把 fanyi 的底层换成了 LLM，依赖 aisdk 来实现，默认的翻译引擎改成了 deepseek。有一天我想起 ydict()：翻译既然能交给大模型，查词为什么还得去别人的库里翻？ 一边是一句翻译加... ]]></description>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <title>图片会躲，图会动，还能点着看：ggimage 这一年</title>
+    <link>https://quartz.jzhao.xyz/package-news/%E5%9B%BE%E7%89%87%E4%BC%9A%E8%BA%B2%EF%BC%8C%E5%9B%BE%E4%BC%9A%E5%8A%A8%EF%BC%9Aggimage%E8%BF%99%E5%8D%8A%E5%B9%B4</link>
+    <guid>https://quartz.jzhao.xyz/package-news/%E5%9B%BE%E7%89%87%E4%BC%9A%E8%BA%B2%EF%BC%8C%E5%9B%BE%E4%BC%9A%E5%8A%A8%EF%BC%9Aggimage%E8%BF%99%E5%8D%8A%E5%B9%B4</guid>
+    <description><![CDATA[  [!一句话版本：ggimage 这一年的更新里，挑几个真正影响画图的讲：图片自己躲开重叠、图片可以只给宽或只给高、图例里放真图、把图片钉在数据坐标上、用帧数据把图做成动画、GIF 拆成帧当原料、鼠标放上去就出数据，外加几个修掉的坑，比如 NA 原来会画出纳米比亚的国旗。] 有人在 GitHub 上提了个 issue，说用 geom_image() 画 GIF 只出第一帧，他想要完整的动画。 这个需求我当时回不了，因为 geom_image() 画的是静态图，一个 raster grob，画完就完了，它压根不知道什么叫时间。 一年过去，这个包攒了不少东西。我不打算念更新日志，只挑几个真正画出来... ]]></description>
+    <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
   </item><item>
-    <title>Bruce Wayne向你扔来一大波飞镖</title>
-    <link>https://quartz.jzhao.xyz/09_%E5%85%AC%E4%BC%97%E5%8F%B7%E6%96%87%E7%AB%A0/R%E5%8C%85%E5%BC%80%E5%8F%91/2026-12-09-geom_batman%E9%A3%9E%E9%95%96</link>
-    <guid>https://quartz.jzhao.xyz/09_%E5%85%AC%E4%BC%97%E5%8F%B7%E6%96%87%E7%AB%A0/R%E5%8C%85%E5%BC%80%E5%8F%91/2026-12-09-geom_batman%E9%A3%9E%E9%95%96</guid>
-    <description><![CDATA[ 最近看到中国籍厨师梁杰财在纽约遇袭身亡的报道，这个世界需要呼唤正义。我想起了当年那篇《画一个印象派的蝙蝠吧》，结尾写过一段话： 既然想起来，那就写一个吧。虽然多年以来，没有再去罪恶之城了。 batman方程是六个式子相乘等于零，拆开来就是六段曲线，椭圆管翅膀尖，两段管耳朵，一段管头顶，一段管翅膀内侧，还有一段管底下那排波浪。我给每段上了一个颜色，画出来是这样： x1 &lt;- c(seq(3, 7, .001), seq(-7, -3, .001)) y1 &lt;- c(3*sqrt(1-(x1/7)^2), -3*sqrt(1-(x1/7)^2)) d1 &lt;- data.frame... ]]></description>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <title>我愿称之为 ”越狱版“ WorkBuddy</title>
+    <link>https://quartz.jzhao.xyz/tools/os/workbuddy-linux-wine</link>
+    <guid>https://quartz.jzhao.xyz/tools/os/workbuddy-linux-wine</guid>
+    <description><![CDATA[ 为什么选择 WorkBuddy？ WorkBuddy 是腾讯推出的 AI 办公助手，国际版（workbuddy.ai）能用 GPT-6-Astra，目前限时免费开放多个大模型： DeepSeek 4.1 — 推理能力强劲 混元 3 — 腾讯自研，中文理解优秀 混元 4 Preview — 最新版本，尝鲜体验 限时不限量啊，本着不用白不用的心理，一定要安排上。 workbuddy.ai/invite 你用我的链接，我得100积分，你得350积分，积分当然是拿来换Tokens用的。看到这里，你已经默默地跑去下载使用了，不需要再读下去了。 但我想跑在 Linux 系统里 WorkBuddy 官方只支... ]]></description>
+    <pubDate>Tue, 15 Sep 2026 00:00:00 GMT</pubDate>
   </item><item>
-    <title>见异思迁：fanyi 把翻译后端换成了大模型</title>
-    <link>https://quartz.jzhao.xyz/09_%E5%85%AC%E4%BC%97%E5%8F%B7%E6%96%87%E7%AB%A0/R%E5%8C%85%E5%BC%80%E5%8F%91/2026-12-08-%E8%A7%81%E5%BC%82%E6%80%9D%E8%BF%81%EF%BC%9Afanyi%E6%8A%8A%E7%BF%BB%E8%AF%91%E5%90%8E%E7%AB%AF%E6%8D%A2%E6%88%90%E4%BA%86%E5%A4%A7%E6%A8%A1%E5%9E%8B</link>
-    <guid>https://quartz.jzhao.xyz/09_%E5%85%AC%E4%BC%97%E5%8F%B7%E6%96%87%E7%AB%A0/R%E5%8C%85%E5%BC%80%E5%8F%91/2026-12-08-%E8%A7%81%E5%BC%82%E6%80%9D%E8%BF%81%EF%BC%9Afanyi%E6%8A%8A%E7%BF%BB%E8%AF%91%E5%90%8E%E7%AB%AF%E6%8D%A2%E6%88%90%E4%BA%86%E5%A4%A7%E6%A8%A1%E5%9E%8B</guid>
-    <description><![CDATA[ 传统的翻译引擎，fanyi包接了6家，各有各的接口和返回格式，接这些本身就是很多脏活，因为我们要从申请账号一路写到异常处理。但是这些传统的机器翻译，在LLM面前是不够打的。 很早就上车 2024 年 1 月，chatglm_translate() 就进了 fanyi。那会儿 R 包里接 LLM 的还真不多。2025 年 12 月 Qwen 和 DeepSeek 跟上，2026 年 1 月 chat_request() 成了一个通用入口。到 0.1.2，LLM 调用全部收进 aisdk 的 generate_text()，DeepSeek、Qwen、ChatGLM 只是内置的特例。 aisdk ... ]]></description>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <title>全网吹的 Omarchy，无非是 Arch 加 DHH 的配置</title>
+    <link>https://quartz.jzhao.xyz/tools/os/Omarchy</link>
+    <guid>https://quartz.jzhao.xyz/tools/os/Omarchy</guid>
+    <description><![CDATA[  [!一句话版本：Omarchy 拆开就是普通 Arch + DHH 的配置。所谓”AI 系统”，不过是把状态栏里监控 CPU/内存的插件换成监控 token 用量；平铺窗口管理器？我玩 i3 的时候，这套东西全是自己配的。] 最近 Omarchy 挺火。 打开推送一看，全是”最美 AI Linux 发行版&quot;&quot;为 AI 时代而生”。DHH 亲自站台，说要”truly democratize Linux”，还说 Linux 在开发者里要爆发了。 我就好奇，点进去看了一圈。 看完只有一个感想：这不就是 Arch Linux 加 DHH 的配置吗？ 一、Omakase 是什么意思... ]]></description>
+    <pubDate>Sun, 30 Aug 2026 00:00:00 GMT</pubDate>
   </item>
     </channel>
   </rss>

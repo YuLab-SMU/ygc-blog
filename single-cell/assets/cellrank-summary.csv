@@ -1,0 +1,7 @@
+"metric","value"
+"n_cells","300"
+"n_terminal_states","1"
+"n_fate_dimensions","1"
+"has_lineage_drivers","FALSE"
+"terminal_state_col","cellrank_terminal_states"
+"fate_probability_cols","cellrank_fate_X0"
